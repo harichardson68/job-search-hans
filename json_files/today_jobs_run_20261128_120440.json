@@ -1,0 +1,48 @@
+{
+  "date": "2026-11-28",
+  "run_id": "20261128_120440",
+  "jobs": [
+    {
+      "job_id": "a26da8769f",
+      "number": "G1",
+      "number_display": "G1",
+      "token": "c6bca2a119",
+      "run_id": "20261128_120440",
+      "title": "Junior QA Automation Engineer - Work From Home, Beginner Level",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 67,
+      "url": "https://remotejobusa0.wpcomstaging.com/junior-qa-automation-engineer-work-from-home-beginner-level/",
+      "matched_keywords": [
+        "training provided",
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote"
+    },
+    {
+      "job_id": "7ee46414de",
+      "number": "A1",
+      "number_display": "A1",
+      "token": "8cd758557c",
+      "run_id": "20261128_120440",
+      "title": "Quality Assurance Engineer II - AMZ9803590 - Job ID",
+      "company": "Amazon",
+      "track": "QA Automation",
+      "score": 45,
+      "url": "https://www.amazon.jobs/en/jobs/10611850",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Amazon Jobs",
+      "is_amazon": true,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title"
+    }
+  ]
+}
