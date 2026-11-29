@@ -1,0 +1,78 @@
+{
+  "date": "2026-11-29",
+  "run_id": "20261129_120427",
+  "jobs": [
+    {
+      "job_id": "74cf77b74c",
+      "number": "1",
+      "number_display": "1",
+      "token": "7059cee3c6",
+      "run_id": "20261129_120427",
+      "title": "Senior Performance Engineer- JMeter, JavaScript - Remote",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 68,
+      "url": "https://www.careerbuilder.com/job-details/senior-performance-engineer-jmeter-javascript-remote-albuquerque-nm--65f71d40-75f8-4e98-baf3-3988949f9d26",
+      "matched_keywords": [
+        "splunk",
+        "javascript",
+        "performance engineer",
+        "rag",
+        "jmeter",
+        "java",
+        "appdynamics",
+        "observability"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "none:no-seniority-signal-found",
+      "query": "\"performance engineer\" \"dynatrace\" OR \"appdynamics\" remote"
+    },
+    {
+      "job_id": "03bdc0cfe2",
+      "number": "G1",
+      "number_display": "G1",
+      "token": "7031d86c4c",
+      "run_id": "20261129_120427",
+      "title": "QA API Tester - Entry Level, Work From Home - Writer Job USA",
+      "company": "Entry Level, Work From Home",
+      "track": "QA Automation",
+      "score": 71,
+      "url": "https://writerjobusa.wpcomstaging.com/qa-api-tester-entry-level-work-from-home/",
+      "matched_keywords": [
+        "career-qa-title",
+        "training provided"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"API test engineer\" OR \"API tester\" remote"
+    },
+    {
+      "job_id": "9a51e7e067",
+      "number": "G2",
+      "number_display": "G2",
+      "token": "13a8dbd174",
+      "run_id": "20261129_120427",
+      "title": "Junior Quality Assurance Engineer - Remote, No Experience Necessary",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 48,
+      "url": "https://writerjobusa.wpcomstaging.com/junior-quality-assurance-engineer-remote-no-experience-necessary/",
+      "matched_keywords": [
+        "career-qa-title",
+        "no experience necessary"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"quality assurance engineer\" remote"
+    }
+  ]
+}
