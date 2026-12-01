@@ -18773,5 +18773,25 @@
       "raw_decision": "Not Interested/Not a match",
       "timestamp": "2026-11-29 23:00"
     }
+  ],
+  "2026-11-30": [
+    {
+      "job_id": "a7c3ae8386",
+      "number": "G1",
+      "title": "WISE INTEGRATION - Technical QA Engineer (B2B Contract",
+      "company": "Technical QA Engineer (B2B Contract",
+      "track": "QA Automation",
+      "score": 64,
+      "url": "https://jobs.lever.co/wise-integration/c9c4c31c-a615-4a08-bce5-25ce680895a3",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "site:jobs.lever.co \"QA engineer\" OR \"test engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-11-30 23:00"
+    }
   ]
 }
