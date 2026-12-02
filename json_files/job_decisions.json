@@ -18793,5 +18793,133 @@
       "raw_decision": "",
       "timestamp": "2026-11-30 23:00"
     }
+  ],
+  "2026-12-01": [
+    {
+      "job_id": "0233edfdf3",
+      "number": "1",
+      "title": "Performance Test Engineer- Loadrunner @ Capgemini",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 223,
+      "url": "https://testdevjobs.com/job/capgemini-performance-test-engineer-loadrunner-29561/",
+      "matched_keywords": [
+        "gemini",
+        "career-qa-title",
+        "loadrunner",
+        "LoadRunner-in-title",
+        "performance test",
+        "qa+performance"
+      ],
+      "source": "Google Jobs",
+      "query": "\"performance test engineer\" \"loadrunner\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-01 23:00"
+    },
+    {
+      "job_id": "98ee50a8f1",
+      "number": "2",
+      "title": "Performance Test Engineer",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 211,
+      "url": "https://hirify.me/jobs/1515546-performance-test-engineer",
+      "matched_keywords": [
+        "python",
+        "career-qa-title",
+        "loadrunner",
+        "java",
+        "performance test",
+        "qa+performance",
+        "neoload"
+      ],
+      "source": "Google Jobs",
+      "query": "\"performance test engineer\" \"loadrunner\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-01 23:00"
+    },
+    {
+      "job_id": "3f732e9054",
+      "number": "G1",
+      "title": "QA Engineer - Senior",
+      "company": "Team Consulting Inc.",
+      "track": "QA Automation",
+      "score": 295,
+      "url": "http://www.indeed.com/job/qa-engineer-senior-35aa63b52ce82b36",
+      "matched_keywords": [
+        "aws",
+        "selenium",
+        "test case design",
+        "javascript",
+        "test plans",
+        "sql",
+        "ci/cd",
+        "scrum",
+        "performance testing",
+        "jenkins",
+        "career-qa-title",
+        "python",
+        "jira",
+        "test cases",
+        "loadrunner",
+        "java",
+        "performance test",
+        "agile",
+        "qa+performance"
+      ],
+      "source": "TheirStack",
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-01 23:00"
+    },
+    {
+      "job_id": "c8d99669a8",
+      "number": "G2",
+      "title": "Quality Assurance Engineer - Accuity \u2022 Remote, US",
+      "company": "Accuity",
+      "track": "QA Automation",
+      "score": 114,
+      "url": "https://www.a11yjobs.com/jobs/quality-assurance-engineer-accuity-G4HGX",
+      "matched_keywords": [
+        "aws",
+        "javascript",
+        "test plans",
+        "test cases",
+        "selenium",
+        "career-qa-title",
+        "cypress",
+        "java"
+      ],
+      "source": "Google Jobs",
+      "query": "\"quality assurance engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-01 23:00"
+    },
+    {
+      "job_id": "def2f037b1",
+      "number": "G3",
+      "title": "Entry Level QA Software Tester - Remote - Writer Job USA",
+      "company": "Writer Job USA",
+      "track": "QA Automation",
+      "score": 66,
+      "url": "https://writerjobusa.wpcomstaging.com/entry-level-qa-software-tester-remote/",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"software tester\" remote -manual",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-01 23:00"
+    }
   ]
 }
