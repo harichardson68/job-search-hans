@@ -1,0 +1,75 @@
+{
+  "date": "2026-12-02",
+  "run_id": "20261202_120614",
+  "jobs": [
+    {
+      "job_id": "b7c858990b",
+      "number": "G1",
+      "number_display": "G1",
+      "token": "9baa1a71a9",
+      "run_id": "20261202_120614",
+      "title": "Senior QA Automation Engineer - Remote Job - Embrace Software Inc.",
+      "company": "Embrace Software Inc.",
+      "track": "QA Automation",
+      "score": 48,
+      "url": "https://embracesoftwareinc.zohorecruit.com/jobs/Careers/720166000054036018/Senior-QA-Automation-Engineer",
+      "matched_keywords": [
+        "career-qa-title",
+        "agile"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Decent Fit",
+      "fit_analysis": "**Decent Fit** \u2014 No description, but you *applied* to 3 near-identical jobs, e.g. \"Quality Assurance Engineer (Remote)\".",
+      "level_signal": "career-qa-title",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote"
+    },
+    {
+      "job_id": "e49aef63d9",
+      "number": "G2",
+      "number_display": "G2",
+      "token": "bb8eff7f09",
+      "run_id": "20261202_120614",
+      "title": "Web & API Test Engineer (API Testing)",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 80,
+      "url": "https://hirify.me/jobs/1522886-web-api-test-engineer",
+      "matched_keywords": [
+        "career-qa-title",
+        "agile",
+        "jira",
+        "postman",
+        "api testing"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"API test engineer\" OR \"API tester\" remote"
+    },
+    {
+      "job_id": "e3a3ac9305",
+      "number": "G3",
+      "number_display": "G3",
+      "token": "c112032c71",
+      "run_id": "20261202_120614",
+      "title": "Entry Level QA Automation Engineer - Remote, No Experience Necessary",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 65,
+      "url": "https://writerjobusa.wpcomstaging.com/entry-level-qa-automation-engineer-remote-no-experience-necessary-2/",
+      "matched_keywords": [
+        "career-qa-title",
+        "no experience necessary"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote"
+    }
+  ]
+}
