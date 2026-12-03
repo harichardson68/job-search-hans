@@ -18921,5 +18921,67 @@
       "raw_decision": "",
       "timestamp": "2026-12-01 23:00"
     }
+  ],
+  "2026-12-02": [
+    {
+      "job_id": "b7c858990b",
+      "number": "G1",
+      "title": "Senior QA Automation Engineer - Remote Job - Embrace Software Inc.",
+      "company": "Embrace Software Inc.",
+      "track": "QA Automation",
+      "score": 48,
+      "url": "https://embracesoftwareinc.zohorecruit.com/jobs/Careers/720166000054036018/Senior-QA-Automation-Engineer",
+      "matched_keywords": [
+        "career-qa-title",
+        "agile"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-02 23:00"
+    },
+    {
+      "job_id": "e49aef63d9",
+      "number": "G2",
+      "title": "Web & API Test Engineer (API Testing)",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 80,
+      "url": "https://hirify.me/jobs/1522886-web-api-test-engineer",
+      "matched_keywords": [
+        "career-qa-title",
+        "agile",
+        "jira",
+        "postman",
+        "api testing"
+      ],
+      "source": "Google Jobs",
+      "query": "\"API test engineer\" OR \"API tester\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-02 23:00"
+    },
+    {
+      "job_id": "e3a3ac9305",
+      "number": "G3",
+      "title": "Entry Level QA Automation Engineer - Remote, No Experience Necessary",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 65,
+      "url": "https://writerjobusa.wpcomstaging.com/entry-level-qa-automation-engineer-remote-no-experience-necessary-2/",
+      "matched_keywords": [
+        "career-qa-title",
+        "no experience necessary"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-02 23:00"
+    }
   ]
 }
