@@ -18983,5 +18983,43 @@
       "raw_decision": "",
       "timestamp": "2026-12-02 23:00"
     }
+  ],
+  "2026-12-03": [
+    {
+      "job_id": "0d87cbbb6d",
+      "number": "G1",
+      "title": "Senior Software QA Test Lead - Remote, USA | Temporary, Full-Time",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 45,
+      "url": "https://www.roseint.com/Jobs/QA-Lead-Remote-Rose-International-Job-511487.html?RD=W",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test lead\" OR \"QA lead\" software remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-03 23:00"
+    },
+    {
+      "job_id": "7b2697f2ea",
+      "number": "G2",
+      "title": "QA Automation Engineer - Remote, USA | Temporary, Full-Time",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 37,
+      "url": "https://www.roseint.com/Jobs/QA-Tester-Remote-Rose-International-Job-511542.html?RD=W",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-03 23:00"
+    }
   ]
 }
