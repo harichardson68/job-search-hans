@@ -19021,5 +19021,36 @@
       "raw_decision": "",
       "timestamp": "2026-12-03 23:00"
     }
+  ],
+  "2026-12-04": [
+    {
+      "job_id": "17b0cf5cc5",
+      "number": "G1",
+      "title": "Test Automation Engineer",
+      "company": "Hunter Strategy",
+      "track": "QA Automation",
+      "score": 242,
+      "url": "https://ats.rippling.com/hunterstrategy/jobs/1a5c85af-2542-4506-a184-fd716d75f34f?jobSite=Indeed",
+      "matched_keywords": [
+        "manual testing",
+        "qa+performance",
+        "user acceptance testing",
+        "k6",
+        "security+",
+        "performance test",
+        "career-qa-title",
+        "locust",
+        "rag",
+        "ci/cd",
+        "jmeter",
+        "performance testing"
+      ],
+      "source": "TheirStack",
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-04 23:00"
+    }
   ]
 }
