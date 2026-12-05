@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-03T23:00:22",
+  "generated_at": "2026-12-04T23:00:16",
   "labeled_weighted": {
-    "applied": 52.8,
-    "rejected": 42.4
+    "applied": 52.4,
+    "rejected": 42.1
   },
   "settings": {
     "half_life_days": 90,
@@ -22,52 +22,52 @@
     "agentic": {
       "adj": -9,
       "applied_w": 3.9,
-      "rejected_w": 11.2
+      "rejected_w": 11.1
     },
     "developer": {
       "adj": -8,
       "applied_w": 1.2,
       "rejected_w": 4.1
     },
-    "ai engineer": {
-      "adj": -7,
-      "applied_w": 4.7,
-      "rejected_w": 9.9
-    },
     "agentic ai": {
       "adj": -7,
       "applied_w": 2.4,
       "rejected_w": 6.0
     },
+    "ai engineer": {
+      "adj": -7,
+      "applied_w": 4.7,
+      "rejected_w": 9.8
+    },
     "solutions": {
       "adj": -6,
-      "applied_w": 2.2,
-      "rejected_w": 4.2
+      "applied_w": 2.1,
+      "rejected_w": 4.1
     },
     "ai": {
       "adj": -6,
-      "applied_w": 13.5,
-      "rejected_w": 24.5
+      "applied_w": 13.4,
+      "rejected_w": 24.3
     },
     "ai automation": {
       "adj": -1,
-      "applied_w": 3.8,
+      "applied_w": 3.7,
       "rejected_w": 3.2
     },
     "engineer": {
       "adj": 1,
-      "applied_w": 36.9,
-      "rejected_w": 27.7
+      "applied_w": 36.6,
+      "rejected_w": 27.5
+    },
+    "software": {
+      "adj": 2,
+      "applied_w": 5.2,
+      "rejected_w": 3.2
     },
     "qa": {
       "adj": 2,
       "applied_w": 7.3,
-      "rejected_w": 4.0
-    },
-    "software": {
-      "adj": 2,
-      "applied_w": 5.3,
-      "rejected_w": 3.2
+      "rejected_w": 3.9
     },
     "architect": {
       "adj": 3,
@@ -76,63 +76,63 @@
     },
     "qa engineer": {
       "adj": 4,
-      "applied_w": 5.6,
-      "rejected_w": 2.4
+      "applied_w": 5.5,
+      "rejected_w": 2.3
     },
     "tester": {
       "adj": 6,
       "applied_w": 9.7,
       "rejected_w": 3.0
     },
-    "inc": {
-      "adj": 7,
-      "applied_w": 6.8,
-      "rejected_w": 1.5
-    },
     "quality": {
       "adj": 7,
       "applied_w": 9.3,
       "rejected_w": 2.5
+    },
+    "inc": {
+      "adj": 7,
+      "applied_w": 6.7,
+      "rejected_w": 1.5
+    },
+    "test": {
+      "adj": 8,
+      "applied_w": 8.0,
+      "rejected_w": 1.8
+    },
+    "performance engineer": {
+      "adj": 8,
+      "applied_w": 5.0,
+      "rejected_w": 0.8
     },
     "assurance": {
       "adj": 8,
       "applied_w": 8.6,
       "rejected_w": 1.7
     },
-    "test": {
-      "adj": 8,
-      "applied_w": 8.1,
-      "rejected_w": 1.8
-    },
     "quality assurance": {
       "adj": 8,
       "applied_w": 8.6,
       "rejected_w": 1.7
     },
-    "performance engineer": {
-      "adj": 8,
-      "applied_w": 5.0,
-      "rejected_w": 0.9
-    },
-    "senior": {
-      "adj": 10,
-      "applied_w": 8.8,
-      "rejected_w": 0.0
-    },
     "performance": {
       "adj": 10,
-      "applied_w": 17.8,
+      "applied_w": 17.7,
       "rejected_w": 1.3
-    },
-    "performance tester": {
-      "adj": 10,
-      "applied_w": 7.0,
-      "rejected_w": 0.4
     },
     "assurance engineer": {
       "adj": 10,
-      "applied_w": 7.8,
+      "applied_w": 7.7,
       "rejected_w": 1.0
+    },
+    "senior": {
+      "adj": 10,
+      "applied_w": 8.7,
+      "rejected_w": 0.0
+    },
+    "performance tester": {
+      "adj": 10,
+      "applied_w": 6.9,
+      "rejected_w": 0.4
     }
   },
   "paused_queries": {},
