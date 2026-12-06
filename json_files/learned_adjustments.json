@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-04T23:00:16",
+  "generated_at": "2026-12-05T23:00:21",
   "labeled_weighted": {
-    "applied": 52.4,
-    "rejected": 42.1
+    "applied": 52.0,
+    "rejected": 41.8
   },
   "settings": {
     "half_life_days": 90,
@@ -17,61 +17,61 @@
     "ml": {
       "adj": -10,
       "applied_w": 0.9,
-      "rejected_w": 4.6
+      "rejected_w": 4.5
     },
     "agentic": {
       "adj": -9,
       "applied_w": 3.9,
-      "rejected_w": 11.1
+      "rejected_w": 11.0
     },
     "developer": {
       "adj": -8,
       "applied_w": 1.2,
-      "rejected_w": 4.1
+      "rejected_w": 4.0
     },
     "agentic ai": {
       "adj": -7,
       "applied_w": 2.4,
-      "rejected_w": 6.0
+      "rejected_w": 5.9
     },
     "ai engineer": {
       "adj": -7,
       "applied_w": 4.7,
       "rejected_w": 9.8
     },
+    "ai": {
+      "adj": -6,
+      "applied_w": 13.3,
+      "rejected_w": 24.1
+    },
     "solutions": {
       "adj": -6,
       "applied_w": 2.1,
       "rejected_w": 4.1
     },
-    "ai": {
-      "adj": -6,
-      "applied_w": 13.4,
-      "rejected_w": 24.3
-    },
     "ai automation": {
       "adj": -1,
       "applied_w": 3.7,
-      "rejected_w": 3.2
+      "rejected_w": 3.1
     },
     "engineer": {
       "adj": 1,
-      "applied_w": 36.6,
-      "rejected_w": 27.5
+      "applied_w": 36.3,
+      "rejected_w": 27.3
+    },
+    "qa": {
+      "adj": 2,
+      "applied_w": 7.2,
+      "rejected_w": 3.9
     },
     "software": {
       "adj": 2,
       "applied_w": 5.2,
-      "rejected_w": 3.2
-    },
-    "qa": {
-      "adj": 2,
-      "applied_w": 7.3,
-      "rejected_w": 3.9
+      "rejected_w": 3.1
     },
     "architect": {
       "adj": 3,
-      "applied_w": 3.8,
+      "applied_w": 3.7,
       "rejected_w": 1.6
     },
     "qa engineer": {
@@ -81,23 +81,28 @@
     },
     "tester": {
       "adj": 6,
-      "applied_w": 9.7,
+      "applied_w": 9.6,
       "rejected_w": 3.0
-    },
-    "quality": {
-      "adj": 7,
-      "applied_w": 9.3,
-      "rejected_w": 2.5
     },
     "inc": {
       "adj": 7,
       "applied_w": 6.7,
       "rejected_w": 1.5
     },
+    "quality": {
+      "adj": 7,
+      "applied_w": 9.2,
+      "rejected_w": 2.5
+    },
     "test": {
       "adj": 8,
-      "applied_w": 8.0,
-      "rejected_w": 1.8
+      "applied_w": 7.9,
+      "rejected_w": 1.7
+    },
+    "quality assurance": {
+      "adj": 8,
+      "applied_w": 8.5,
+      "rejected_w": 1.7
     },
     "performance engineer": {
       "adj": 8,
@@ -106,33 +111,28 @@
     },
     "assurance": {
       "adj": 8,
-      "applied_w": 8.6,
+      "applied_w": 8.5,
       "rejected_w": 1.7
-    },
-    "quality assurance": {
-      "adj": 8,
-      "applied_w": 8.6,
-      "rejected_w": 1.7
-    },
-    "performance": {
-      "adj": 10,
-      "applied_w": 17.7,
-      "rejected_w": 1.3
-    },
-    "assurance engineer": {
-      "adj": 10,
-      "applied_w": 7.7,
-      "rejected_w": 1.0
-    },
-    "senior": {
-      "adj": 10,
-      "applied_w": 8.7,
-      "rejected_w": 0.0
     },
     "performance tester": {
       "adj": 10,
       "applied_w": 6.9,
       "rejected_w": 0.4
+    },
+    "performance": {
+      "adj": 10,
+      "applied_w": 17.5,
+      "rejected_w": 1.3
+    },
+    "assurance engineer": {
+      "adj": 10,
+      "applied_w": 7.6,
+      "rejected_w": 1.0
+    },
+    "senior": {
+      "adj": 10,
+      "applied_w": 8.6,
+      "rejected_w": 0.0
     }
   },
   "paused_queries": {},
@@ -216,10 +216,10 @@
       "last_seen": "2026-10-31"
     },
     "site:jobs.lever.co \"QA engineer\" OR \"test engineer\" remote": {
-      "shown": 3,
+      "shown": 4,
       "applied": 1,
       "rejected": 0,
-      "last_seen": "2026-11-30"
+      "last_seen": "2026-12-05"
     },
     "\"test lead\" OR \"QA lead\" software remote": {
       "shown": 3,
