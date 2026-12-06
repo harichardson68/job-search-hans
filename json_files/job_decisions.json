@@ -19052,5 +19052,31 @@
       "raw_decision": "",
       "timestamp": "2026-12-04 23:00"
     }
+  ],
+  "2026-12-05": [
+    {
+      "job_id": "f5234dbe19",
+      "number": "G1",
+      "title": "Avive - Cloud Test Engineer (Remote East Coast)",
+      "company": "Avivesolutions",
+      "track": "QA Automation",
+      "score": 122,
+      "url": "https://jobs.lever.co/AviveSolutions/91a39ae1-ebf8-4375-a0ad-af0bd3b6858d/apply",
+      "matched_keywords": [
+        "selenium",
+        "test cases",
+        "jira",
+        "manual testing",
+        "career-qa-title",
+        "python",
+        "aws"
+      ],
+      "source": "Google Jobs",
+      "query": "site:jobs.lever.co \"QA engineer\" OR \"test engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-05 23:00"
+    }
   ]
 }
