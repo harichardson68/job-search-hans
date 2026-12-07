@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-07",
+  "run_id": "20261207_120711",
+  "jobs": [
+    {
+      "job_id": "8741faddd2",
+      "number": "1",
+      "number_display": "1",
+      "token": "2df712f38b",
+      "run_id": "20261207_120711",
+      "title": "Performance Engineer II, EPC (Remote) Job [REMOTE] in",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 56,
+      "url": "https://www.careerbuilder.com/job-details/performance-engineer-ii-epc-remote-capitol-va--23e388aa-d1f7-439d-8883-eb27826d3d23",
+      "matched_keywords": [
+        "jmeter",
+        "java",
+        "javascript",
+        "performance engineer"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "none:no-seniority-signal-found",
+      "query": "\"performance engineer\" \"jmeter\" remote"
+    },
+    {
+      "job_id": "6cdeebbd4c",
+      "number": "G1",
+      "number_display": "G1",
+      "token": "dd4703a74a",
+      "run_id": "20261207_120711",
+      "title": "QA Automation Engineer - Remote",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 37,
+      "url": "https://www.indeed.com/viewjob?jk=28d7a3b7b02cd590",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote"
+    }
+  ]
+}

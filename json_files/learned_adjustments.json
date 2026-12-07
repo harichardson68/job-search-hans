@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-05T23:00:21",
+  "generated_at": "2026-12-06T23:00:30",
   "labeled_weighted": {
-    "applied": 52.0,
-    "rejected": 41.8
+    "applied": 51.6,
+    "rejected": 41.5
   },
   "settings": {
     "half_life_days": 90,
@@ -21,8 +21,8 @@
     },
     "agentic": {
       "adj": -9,
-      "applied_w": 3.9,
-      "rejected_w": 11.0
+      "applied_w": 3.8,
+      "rejected_w": 10.9
     },
     "developer": {
       "adj": -8,
@@ -36,13 +36,13 @@
     },
     "ai engineer": {
       "adj": -7,
-      "applied_w": 4.7,
-      "rejected_w": 9.8
+      "applied_w": 4.6,
+      "rejected_w": 9.7
     },
     "ai": {
       "adj": -6,
-      "applied_w": 13.3,
-      "rejected_w": 24.1
+      "applied_w": 13.2,
+      "rejected_w": 23.9
     },
     "solutions": {
       "adj": -6,
@@ -56,18 +56,18 @@
     },
     "engineer": {
       "adj": 1,
-      "applied_w": 36.3,
-      "rejected_w": 27.3
+      "applied_w": 36.1,
+      "rejected_w": 27.1
+    },
+    "software": {
+      "adj": 2,
+      "applied_w": 5.1,
+      "rejected_w": 3.1
     },
     "qa": {
       "adj": 2,
       "applied_w": 7.2,
       "rejected_w": 3.9
-    },
-    "software": {
-      "adj": 2,
-      "applied_w": 5.2,
-      "rejected_w": 3.1
     },
     "architect": {
       "adj": 3,
@@ -76,58 +76,58 @@
     },
     "qa engineer": {
       "adj": 4,
-      "applied_w": 5.5,
+      "applied_w": 5.4,
       "rejected_w": 2.3
     },
     "tester": {
       "adj": 6,
-      "applied_w": 9.6,
-      "rejected_w": 3.0
+      "applied_w": 9.5,
+      "rejected_w": 2.9
     },
     "inc": {
       "adj": 7,
-      "applied_w": 6.7,
-      "rejected_w": 1.5
+      "applied_w": 6.6,
+      "rejected_w": 1.4
     },
     "quality": {
       "adj": 7,
-      "applied_w": 9.2,
-      "rejected_w": 2.5
+      "applied_w": 9.1,
+      "rejected_w": 2.4
+    },
+    "quality assurance": {
+      "adj": 8,
+      "applied_w": 8.4,
+      "rejected_w": 1.7
+    },
+    "assurance": {
+      "adj": 8,
+      "applied_w": 8.4,
+      "rejected_w": 1.7
     },
     "test": {
       "adj": 8,
       "applied_w": 7.9,
       "rejected_w": 1.7
     },
-    "quality assurance": {
-      "adj": 8,
-      "applied_w": 8.5,
-      "rejected_w": 1.7
-    },
     "performance engineer": {
       "adj": 8,
-      "applied_w": 5.0,
+      "applied_w": 4.9,
       "rejected_w": 0.8
-    },
-    "assurance": {
-      "adj": 8,
-      "applied_w": 8.5,
-      "rejected_w": 1.7
     },
     "performance tester": {
       "adj": 10,
-      "applied_w": 6.9,
+      "applied_w": 6.8,
       "rejected_w": 0.4
     },
     "performance": {
       "adj": 10,
-      "applied_w": 17.5,
+      "applied_w": 17.4,
       "rejected_w": 1.3
     },
     "assurance engineer": {
       "adj": 10,
       "applied_w": 7.6,
-      "rejected_w": 1.0
+      "rejected_w": 0.9
     },
     "senior": {
       "adj": 10,
@@ -168,10 +168,10 @@
       "last_seen": "2026-12-01"
     },
     "\"software tester\" remote -manual": {
-      "shown": 7,
+      "shown": 8,
       "applied": 2,
       "rejected": 0,
-      "last_seen": "2026-12-01"
+      "last_seen": "2026-12-06"
     },
     "site:boards.greenhouse.io \"QA engineer\" remote": {
       "shown": 2,
@@ -228,10 +228,10 @@
       "last_seen": "2026-12-03"
     },
     "\"LoadRunner Enterprise\" OR \"LoadRunner Cloud\" remote": {
-      "shown": 2,
+      "shown": 4,
       "applied": 1,
       "rejected": 0,
-      "last_seen": "2026-11-19"
+      "last_seen": "2026-12-06"
     },
     "\"performance engineer\" \"dynatrace\" OR \"appdynamics\" remote": {
       "shown": 1,
