@@ -19078,5 +19078,103 @@
       "raw_decision": "",
       "timestamp": "2026-12-05 23:00"
     }
+  ],
+  "2026-12-06": [
+    {
+      "job_id": "8d65fc9288",
+      "number": "1",
+      "title": "JMeter vs LoadRunner NeoLoad: Enterprise Switch Guide",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 170,
+      "url": "https://docs.jmeter.ai/topics/jmeter-vs-enterprise/",
+      "matched_keywords": [
+        "LoadRunner-in-title",
+        "loadrunner",
+        "neoload",
+        "jmeter"
+      ],
+      "source": "Google Jobs",
+      "query": "\"LoadRunner Enterprise\" OR \"LoadRunner Cloud\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-06 23:00"
+    },
+    {
+      "job_id": "af6b21a24f",
+      "number": "G1",
+      "title": "Sr. QA Automation and Accessibility Lead",
+      "company": "Karthik Consulting",
+      "track": "QA Automation",
+      "score": 272,
+      "url": "https://www.karthikconsulting.com/jobs/sr-qa-automation-and-accessibility-lead/",
+      "matched_keywords": [
+        "qa+performance",
+        "k6",
+        "ci/cd",
+        "agile",
+        "test plans",
+        "selenium",
+        "career-qa-title",
+        "gatling",
+        "jira",
+        "cypress",
+        "rag",
+        "jmeter",
+        "performance testing",
+        "aws",
+        "performance test",
+        "uat"
+      ],
+      "source": "TheirStack",
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-06 23:00"
+    },
+    {
+      "job_id": "d440459c67",
+      "number": "G2",
+      "title": "Test Engineer III Job in - PlanIT Group LLC",
+      "company": "PlanIT Group LLC",
+      "track": "QA Automation",
+      "score": 203,
+      "url": "https://www.careerbuilder.com/job-details/test-engineer-iii-richmond-va--1fd9770e-3060-4fcf-87df-8a5629db94a9",
+      "matched_keywords": [
+        "qa+performance",
+        "performance tester",
+        "loadrunner",
+        "career-qa-title",
+        "performance test"
+      ],
+      "source": "Google Jobs",
+      "query": "\"LoadRunner Enterprise\" OR \"LoadRunner Cloud\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-06 23:00"
+    },
+    {
+      "job_id": "3515f6746d",
+      "number": "G3",
+      "title": "Entry Level Software Tester - Remote, No Experience Necessary",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 84,
+      "url": "https://testerjobusa.wpcomstaging.com/entry-level-software-tester-remote-no-experience-necessary/",
+      "matched_keywords": [
+        "no experience necessary",
+        "test cases",
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"software tester\" remote -manual",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-06 23:00"
+    }
   ]
 }
