@@ -19176,5 +19176,46 @@
       "raw_decision": "",
       "timestamp": "2026-12-06 23:00"
     }
+  ],
+  "2026-12-07": [
+    {
+      "job_id": "8741faddd2",
+      "number": "1",
+      "title": "Performance Engineer II, EPC (Remote) Job [REMOTE] in",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 56,
+      "url": "https://www.careerbuilder.com/job-details/performance-engineer-ii-epc-remote-capitol-va--23e388aa-d1f7-439d-8883-eb27826d3d23",
+      "matched_keywords": [
+        "jmeter",
+        "java",
+        "javascript",
+        "performance engineer"
+      ],
+      "source": "Google Jobs",
+      "query": "\"performance engineer\" \"jmeter\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-07 23:00"
+    },
+    {
+      "job_id": "6cdeebbd4c",
+      "number": "G1",
+      "title": "QA Automation Engineer - Remote",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 37,
+      "url": "https://www.indeed.com/viewjob?jk=28d7a3b7b02cd590",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-07 23:00"
+    }
   ]
 }
