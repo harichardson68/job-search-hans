@@ -19217,5 +19217,32 @@
       "raw_decision": "",
       "timestamp": "2026-12-07 23:00"
     }
+  ],
+  "2026-12-08": [
+    {
+      "job_id": "e2f504c021",
+      "number": "A1",
+      "number_display": "A1",
+      "title": "Quality Assurance Engineer II - AMZ10564151 - Job ID",
+      "company": "Amazon",
+      "track": "QA Automation",
+      "score": 45,
+      "url": "https://www.amazon.jobs/en/jobs/10622645",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Amazon Jobs",
+      "is_amazon": true,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "decision": "pending",
+      "reason": "",
+      "detection_method": "auto",
+      "confidence": 1.0,
+      "notes": "",
+      "reviewed": false,
+      "reviewed_date": "",
+      "recorded_at": "2026-12-08T12:06:16.947952"
+    }
   ]
 }
