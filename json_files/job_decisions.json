@@ -19220,9 +19220,86 @@
   ],
   "2026-12-08": [
     {
+      "job_id": "81b66f1840",
+      "number": "1",
+      "title": "Senior Agentic AI QA Engineer (LLM Testing, Python Automation & Cybersecurity)",
+      "company": "N/A",
+      "track": "AI Engineering",
+      "score": 172,
+      "url": "https://testdevjobs.com/job/axiom-path-senior-agentic-ai-qa-engineer-llm-testing-python-automation-and-cybersecurity-30313/",
+      "matched_keywords": [
+        "agentic ai",
+        "python",
+        "career-qa-title",
+        "agentic",
+        "ai qa engineer",
+        "llm",
+        "ai qa"
+      ],
+      "source": "Google Jobs",
+      "query": "\"AI QA engineer\" OR \"AI test engineer\" OR \"AI SDET\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-08 23:00"
+    },
+    {
+      "job_id": "f9feb1b1e8",
+      "number": "2",
+      "title": "Application Performance Engineer - Remote",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 45,
+      "url": "https://www.indeed.com/viewjob?jk=bd602e9b6a623dae",
+      "matched_keywords": [
+        "performance engineer"
+      ],
+      "source": "Google Jobs",
+      "query": "\"performance engineer\" \"dynatrace\" OR \"appdynamics\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-08 23:00"
+    },
+    {
+      "job_id": "b67d06dd52",
+      "number": "G1",
+      "title": "Senior Software Quality Assurance Engineer :: Washington, DC (Remote)",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 45,
+      "url": "https://www.careerbuilder.com/job-details/senior-software-quality-assurance-engineer-washington-dc-remote-washington-dc--77848e1d-ee99-4f97-a465-f8b441ef7598",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"quality assurance engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-08 23:00"
+    },
+    {
+      "job_id": "a65a70830e",
+      "number": "G2",
+      "title": "REMOTE Test Automation Engineer",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 43,
+      "url": "https://career.io/job/remote-remote-test-automation-engineer-bentonville-software-technology-05edc4a7e9ccf49d53156dbb32f8bcd3",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-08 23:00"
+    },
+    {
       "job_id": "e2f504c021",
       "number": "A1",
-      "number_display": "A1",
       "title": "Quality Assurance Engineer II - AMZ10564151 - Job ID",
       "company": "Amazon",
       "track": "QA Automation",
@@ -19232,17 +19309,11 @@
         "career-qa-title"
       ],
       "source": "Amazon Jobs",
-      "is_amazon": true,
-      "fit_tier": "Unknown Fit",
-      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
-      "decision": "pending",
-      "reason": "",
-      "detection_method": "auto",
-      "confidence": 1.0,
-      "notes": "",
-      "reviewed": false,
-      "reviewed_date": "",
-      "recorded_at": "2026-12-08T12:06:16.947952"
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-08 23:00"
     }
   ]
 }
