@@ -19315,5 +19315,99 @@
       "raw_decision": "",
       "timestamp": "2026-12-08 23:00"
     }
+  ],
+  "2026-12-09": [
+    {
+      "job_id": "acaae47af6",
+      "number": "1",
+      "title": "Sr. Load & Performance Engineer (Remote \u00b7 United States)",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 130,
+      "url": "https://career.io/job/remote-sr-load-performance-engineer-software-technology-7ef2aa9f6e113b8468c6f33f78271456",
+      "matched_keywords": [
+        "loadrunner",
+        "performance engineer",
+        "jmeter"
+      ],
+      "source": "Google Jobs",
+      "query": "\"performance engineer\" \"loadrunner\" OR \"vugen\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-09 23:00"
+    },
+    {
+      "job_id": "6f5f6d1407",
+      "number": "G1",
+      "title": "Software Test Engineer",
+      "company": "Quantum Sky Engineering LLC",
+      "track": "QA Automation",
+      "score": 325,
+      "url": "https://careers-quantumsky.icims.com/jobs/2525/software-test-engineer/job",
+      "matched_keywords": [
+        "selenium",
+        "qa+performance",
+        "api testing",
+        "aws",
+        "test case design",
+        "sla",
+        "jira",
+        "test cases",
+        "jmeter",
+        "rag",
+        "sql",
+        "career-qa-title",
+        "performance test",
+        "postman",
+        "agile",
+        "loadrunner",
+        "manual testing",
+        "servicenow",
+        "performance testing"
+      ],
+      "source": "TheirStack",
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-09 23:00"
+    },
+    {
+      "job_id": "4ac51d9222",
+      "number": "G2",
+      "title": "API Tester | Coppersys Careers",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 66,
+      "url": "https://coppersys.com/job-api-tester.html",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"API test engineer\" OR \"API tester\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-09 23:00"
+    },
+    {
+      "job_id": "c7f6864127",
+      "number": "G3",
+      "title": "QA Automation Engineer Remote / Telecommute Jobs - ClearanceJobs",
+      "company": "ClearanceJobs",
+      "track": "QA Automation",
+      "score": 37,
+      "url": "https://www.clearancejobs.com/jobs/9370470/qa-automation-engineer?source=job_search",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-09 23:00"
+    }
   ]
 }
