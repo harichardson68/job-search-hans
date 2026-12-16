@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-08T23:00:26",
+  "generated_at": "2026-12-09T23:00:24",
   "labeled_weighted": {
-    "applied": 50.8,
-    "rejected": 40.8
+    "applied": 50.4,
+    "rejected": 40.5
   },
   "settings": {
     "half_life_days": 90,
@@ -22,61 +22,61 @@
     "agentic": {
       "adj": -9,
       "applied_w": 3.8,
-      "rejected_w": 10.8
+      "rejected_w": 10.7
     },
     "developer": {
       "adj": -8,
       "applied_w": 1.2,
       "rejected_w": 3.9
     },
+    "ai engineer": {
+      "adj": -7,
+      "applied_w": 4.5,
+      "rejected_w": 9.5
+    },
     "agentic ai": {
       "adj": -7,
       "applied_w": 2.3,
       "rejected_w": 5.8
     },
-    "ai engineer": {
-      "adj": -7,
-      "applied_w": 4.6,
-      "rejected_w": 9.5
+    "ai": {
+      "adj": -6,
+      "applied_w": 12.9,
+      "rejected_w": 23.4
     },
     "solutions": {
       "adj": -6,
       "applied_w": 2.1,
       "rejected_w": 4.0
     },
-    "ai": {
-      "adj": -6,
-      "applied_w": 13.0,
-      "rejected_w": 23.6
-    },
     "ai automation": {
       "adj": -1,
       "applied_w": 3.6,
-      "rejected_w": 3.1
+      "rejected_w": 3.0
     },
     "software": {
       "adj": 1,
-      "applied_w": 5.1,
-      "rejected_w": 3.1
+      "applied_w": 5.0,
+      "rejected_w": 3.0
     },
     "qa": {
       "adj": 2,
-      "applied_w": 7.1,
+      "applied_w": 7.0,
       "rejected_w": 3.8
     },
     "architect": {
       "adj": 3,
-      "applied_w": 3.7,
+      "applied_w": 3.6,
       "rejected_w": 1.5
     },
     "qa engineer": {
       "adj": 4,
       "applied_w": 5.3,
-      "rejected_w": 2.3
+      "rejected_w": 2.2
     },
     "tester": {
       "adj": 6,
-      "applied_w": 9.4,
+      "applied_w": 9.3,
       "rejected_w": 2.9
     },
     "inc": {
@@ -86,37 +86,32 @@
     },
     "quality": {
       "adj": 7,
-      "applied_w": 9.0,
+      "applied_w": 8.9,
       "rejected_w": 2.4
+    },
+    "test": {
+      "adj": 8,
+      "applied_w": 7.7,
+      "rejected_w": 1.7
     },
     "quality assurance": {
       "adj": 8,
-      "applied_w": 8.3,
+      "applied_w": 8.2,
       "rejected_w": 1.6
     },
     "assurance": {
       "adj": 8,
-      "applied_w": 8.3,
+      "applied_w": 8.2,
       "rejected_w": 1.6
-    },
-    "test": {
-      "adj": 8,
-      "applied_w": 7.8,
-      "rejected_w": 1.7
     },
     "performance engineer": {
       "adj": 8,
       "applied_w": 4.8,
       "rejected_w": 0.8
     },
-    "performance tester": {
-      "adj": 10,
-      "applied_w": 6.7,
-      "rejected_w": 0.4
-    },
     "assurance engineer": {
       "adj": 10,
-      "applied_w": 7.5,
+      "applied_w": 7.4,
       "rejected_w": 0.9
     },
     "senior": {
@@ -126,8 +121,13 @@
     },
     "performance": {
       "adj": 10,
-      "applied_w": 17.1,
+      "applied_w": 17.0,
       "rejected_w": 1.2
+    },
+    "performance tester": {
+      "adj": 10,
+      "applied_w": 6.7,
+      "rejected_w": 0.4
     }
   },
   "paused_queries": {},
@@ -187,10 +187,10 @@
       "last_seen": "2026-10-21"
     },
     "\"API test engineer\" OR \"API tester\" remote": {
-      "shown": 6,
+      "shown": 7,
       "applied": 1,
       "rejected": 1,
-      "last_seen": "2026-12-02"
+      "last_seen": "2026-12-09"
     },
     "\"junior AI engineer\" OR \"associate AI engineer\" remote": {
       "shown": 1,
@@ -319,10 +319,10 @@
       "last_seen": "2026-11-08"
     },
     "\"test automation engineer\" OR \"QA automation engineer\" remote": {
-      "shown": 12,
+      "shown": 13,
       "applied": 0,
       "rejected": 0,
-      "last_seen": "2026-12-08"
+      "last_seen": "2026-12-09"
     },
     "\"AI QA engineer\" OR \"AI test engineer\" OR \"AI SDET\" remote": {
       "shown": 6,
@@ -337,10 +337,10 @@
       "last_seen": "2026-11-20"
     },
     "\"performance engineer\" \"loadrunner\" OR \"vugen\" remote": {
-      "shown": 1,
+      "shown": 2,
       "applied": 0,
       "rejected": 0,
-      "last_seen": "2026-11-14"
+      "last_seen": "2026-12-09"
     }
   }
 }
