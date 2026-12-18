@@ -19553,5 +19553,133 @@
       "raw_decision": "",
       "timestamp": "2026-12-16 23:00"
     }
+  ],
+  "2026-12-17": [
+    {
+      "job_id": "578ddb0060",
+      "number": "1",
+      "title": "Staff Performance & Reliability Engineer Job [REMOTE]",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 45,
+      "url": "https://www.monster.com/job-openings/staff-performance-reliability-engineer-new-york-ny--19eb98ad-aaad-44a4-9167-be072658f223",
+      "matched_keywords": [
+        "load testing"
+      ],
+      "source": "Google Jobs",
+      "query": "\"site reliability\" \"load testing\" OR \"performance testing\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-17 23:00"
+    },
+    {
+      "job_id": "91c6e290e4",
+      "number": "G1",
+      "title": "Senior QA Engineer",
+      "company": "NeoGenomics Laboratories",
+      "track": "QA Automation",
+      "score": 267,
+      "url": "https://jobs.jobvite.com/neogenomics/job/oqOaBfwJ?utm_medium=adzuna&utm_source=adzuna",
+      "matched_keywords": [
+        "regression testing",
+        "postman",
+        "rag",
+        "java",
+        "selenium",
+        "career-qa-title",
+        "jmeter",
+        "user acceptance testing",
+        "javascript",
+        "performance testing",
+        "scrum",
+        "agile",
+        "sql",
+        "jenkins",
+        "load testing",
+        "qa+performance",
+        "test cases",
+        "performance test"
+      ],
+      "source": "TheirStack",
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-17 23:00"
+    },
+    {
+      "job_id": "85284f915e",
+      "number": "G2",
+      "title": "Software Developer/Software Engineer in Test",
+      "company": "General Dynamics Information Technology",
+      "track": "QA Automation",
+      "score": 161,
+      "url": "https://www.gdit.com/careers/job/df300ae07/software-developersoftware-engineer-in-test/",
+      "matched_keywords": [
+        "postman",
+        "aws",
+        "rag",
+        "jmeter",
+        "bottleneck",
+        "jira",
+        "scrum",
+        "test plans",
+        "performance testing",
+        "sql",
+        "agile",
+        "api testing",
+        "jenkins",
+        "ci/cd",
+        "test case design",
+        "exploratory testing",
+        "performance test"
+      ],
+      "source": "TheirStack",
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-17 23:00"
+    },
+    {
+      "job_id": "00fdd6a58f",
+      "number": "G3",
+      "title": "Software Tester (Student Friendly) - Remote - Writer Job USA",
+      "company": "Writer Job USA",
+      "track": "QA Automation",
+      "score": 66,
+      "url": "https://writerjobusa.wpcomstaging.com/software-tester-student-friendly-remote/",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"software tester\" remote -manual",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-17 23:00"
+    },
+    {
+      "job_id": "e13b3cdbe0",
+      "number": "G4",
+      "title": "Agile QA Test Lead - Remote, No Experience Necessary",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 64,
+      "url": "https://testerjobusa.wpcomstaging.com/agile-qa-test-lead-remote-no-experience-necessary/",
+      "matched_keywords": [
+        "agile",
+        "career-qa-title",
+        "no experience necessary",
+        "test plans"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test lead\" OR \"QA lead\" software remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-17 23:00"
+    }
   ]
 }
