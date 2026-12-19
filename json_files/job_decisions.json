@@ -19681,5 +19681,32 @@
       "raw_decision": "",
       "timestamp": "2026-12-17 23:00"
     }
+  ],
+  "2026-12-19": [
+    {
+      "job_id": "f017c08c10",
+      "number": "A1",
+      "number_display": "A1",
+      "title": "Senior Quality Assurance Engineer, Systems V&V, Advanced ...",
+      "company": "Amazon",
+      "track": "QA Automation",
+      "score": 45,
+      "url": "https://www.amazon.jobs/en/jobs/10633340",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Amazon Jobs",
+      "is_amazon": true,
+      "fit_tier": "Decent Fit",
+      "fit_analysis": "**Decent Fit** \u2014 No description, but you *applied* to 2 near-identical jobs, e.g. \"Quality Assurance Engineer I, Mechatronics and ...\".",
+      "decision": "pending",
+      "reason": "",
+      "detection_method": "auto",
+      "confidence": 1.0,
+      "notes": "",
+      "reviewed": false,
+      "reviewed_date": "",
+      "recorded_at": "2026-12-19T12:05:30.108541"
+    }
   ]
 }

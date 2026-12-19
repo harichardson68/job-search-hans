@@ -1,0 +1,282 @@
+
+============================================================
+  Job Search Run: 2026-12-19 12:00:06
+============================================================
+[GIT] Pulling latest from GitHub...
+   [OK] Already up to date.
+
+=======================================================
+  Hans Richardson  Automated Job Search
+  Target: LoadRunner / Performance Engineer (Remote)
+=======================================================
+
+[SEARCH] Searching Google Jobs via Serper...
+   [DEBUG] Serper 'site:dice.com/job-detail "jmeter" "performance" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper 'site:dice.com/job-detail "performance test engineer" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper 'site:dice.com/job-detail "loadrunner" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper 'site:dice.com/job-detail "performance engineer" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"performance test engineer" "loadrunner" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"load test engineer" "loadrunner" remote': 0 jobs, 2 organic, status 200
+   [DEBUG] Serper '"performance engineer" "loadrunner" OR "vugen" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"LoadRunner Enterprise" OR "LoadRunner Cloud" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"performance engineer" "jmeter" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"neoload" OR "blazemeter" OR "k6" OR "gatling" performance remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"performance engineer" "dynatrace" OR "appdynamics" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"site reliability" "load testing" OR "performance testing" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"performance engineer" remote contract "W2" OR "C2C"': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"performance engineer" OR "performance tester" "Kansas City"': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper 'site:dice.com/job-detail "software test engineer" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper 'site:dice.com/job-detail "QA engineer" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"quality assurance engineer" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"software tester" remote -manual': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"API test engineer" OR "API tester" remote': 0 jobs, 7 organic, status 200
+   [DEBUG] Serper 'site:jobs.lever.co "QA engineer" OR "test engineer" remote': 0 jobs, 8 organic, status 200
+   [DEBUG] Serper 'site:boards.greenhouse.io "QA engineer" remote': 0 jobs, 0 organic, status 200
+   [DEBUG] Serper '"test automation engineer" OR "QA automation engineer" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"test lead" OR "QA lead" software remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"QA" OR "test engineer" OR "software tester" "Kansas City"': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"AI QA engineer" OR "AI test engineer" OR "AI SDET" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"AI automation engineer" OR "AI workflow engineer" remote': 0 jobs, 10 organic, status 200
+   [DEBUG] Serper '"AI integration engineer" OR "AI systems engineer" remote': 0 jobs, 10 organic, status 200
+   [GOTO] Google Jobs: 180 wrapped links, 180 resolved via /resolve, 0 via redirect, 0 dropped
+[LEARN] Loaded 20 learned title adjustments
+   [LEARNED] +10 (performance tester+10) Performance Tester - SDVS Technologies LLC - Remot
+   [LEARNED] +10 (performance tester+10) Performance Tester ::: W2 Only - VRN Technologies
+   [LEARNED] +10 (performance+10) Performance Engineering Lead (W2 Contract)
+   [LEARNED] +10 (performance tester+10) Performance Tester - SDVS Technologies LLC - Remot
+   [LEARNED] +10 (performance tester+10) Performance Tester - SDVS Technologies LLC - Remot
+   [LEARNED] +10 (senior+10) Senior QA Automation Engineer - Apar Technologies
+   [LEARNED] +10 (performance+10) Asset Performance Engineer - Divert - Remote
+   [DEBUG] Serper FILTERED-non-US (city/country bangalore): Best Performance Testing Jobs in 2026
+   [DEBUG] Serper FILTERED-searchpage: Loadrunner Jobs, Employment in Travis County, TX
+   [LEARNED] +10 (performance+10) Senior Performance Test Engineer (Full time, Remot
+   [DEBUG] Serper FILTERED-non-US (city/country canada): Lead Performance Test Engineer at Diligente Techno
+   [DEBUG] Serper FILTERED-searchpage: Performance Test Engineer - Xeedo Technologies
+   [LEARNED] +10 (performance+10) Performance Test Engineer - Pittsburgh, Penn. area
+   [LEARNED] +10 (performance+10) Senior Performance Test Engineer - Remote
+   [DEBUG] Serper FILTERED-career-info-title: Quality Engineering Lead Jobs in India 2026: Salar
+   [DEBUG] Serper FILTERED-non-US (city/country india): Best Performance Testing Jobs in 2026
+   [DEBUG] Serper FILTERED-searchpage: Loadrunner Jobs, Employment in Travis County, TX
+   [LEARNED] +10 (performance+10) Remote AWS Performance Test Automation Engineer
+   [DEBUG] Serper FILTERED-non-US (city/country canada): Performance Tester Job - Markham, ON, Canada (Unit
+   [DEBUG] Serper FILTERED-searchpage: Loadrunner Jobs, Employment in Chesterbrook, PA
+   [DEBUG] Serper FILTERED-searchpage: Performance Test Engineer - Xeedo Technologies
+   [DEBUG] Serper FILTERED-non-US (city/country india): Harsh Goyal's Post
+   [DEBUG] Serper FILTERED-searchpage: Now Hiring: 75 Test Analyst Jobs in West Sacrament
+   [DEBUG] Serper FILTERED-non-US (city/country canada): Performance Tester Job - Markham, ON, Canada (Unit
+   [DEBUG] Serper FILTERED-searchpage: 50 Systems Test Engineer Jobs in Natoma Station ..
+   [DEBUG] Serper FILTERED-non-US (tld .com.br): Oracle Utilities QA & Performance Engineer (C2M...
+   [LEARNED] +10 (performance+10) Senior Performance Engineer- JMeter, JavaScript - 
+   [LEARNED] +10 (performance+10) Polar IT Services Performance Engineer Job in Remo
+   [LEARNED] +10 (performance+10) Performance Test Engineer at PhoenixTeam
+   [DEBUG] Serper FILTERED-searchpage: 11 Jmeter Trainner Jobs and Vacancies - 15 Decembe
+   [DEBUG] Serper FILTERED-fp_domain:jobrapido.com: Remote QA Automation & Performance Engineer - Jobr
+   [DEBUG] Serper FILTERED-searchpage: NeoLoad jobs in Salisbury, MD, USA
+   [DEBUG] Serper FILTERED-non-US (city/country bangalore): Best Performance Testing Jobs in 2026
+   [LEARNED] +10 (performance+10) Senior Performance Test Engineer ID104906 at Agile
+   [DEBUG] Serper FILTERED-non-US (city/country paris): JMeter vs k6: Load Testing Tool Comparison
+   [DEBUG] Serper FILTERED-non-US (city/country vienna): Senior Dynatrace Administrator / Observability Eng
+   [DEBUG] Serper FILTERED-searchpage: Now Hiring: 100 Reliability Engineer Jobs in Wixom
+   [DEBUG] Serper FILTERED-non-US (city/country rome): Performance Engineer Job - Bangalore, Karnataka, I
+   [DEBUG] Serper FILTERED-non-US (city/country pune): Best Performance Testing Jobs in 2026
+   [DEBUG] Serper FILTERED-searchpage: Part time remote reliability engineer jobs in Remo
+   [DEBUG] Serper FILTERED-searchpage: 100 Performance Engineer Jobs in Trentwood, WA
+   [DEBUG] Serper FILTERED-listing-title: 165 gui testing Job Vacancies in US | Hiring Now
+   [DEBUG] Serper FILTERED-searchpage: Now Hiring: 75 Performance Engineer Jobs in Tangen
+   [DEBUG] Serper FILTERED-searchpage: Performance Engineer jobs in Keansburg, NJ
+   [DEBUG] Serper FILTERED-searchpage: Now Hiring: 300 Performance Tester Jobs in Oakland
+   [DEBUG] Serper FILTERED-non-US (city turin): Mechanical Engineer Jobs in Food Manufacturing
+   [DEBUG] Serper FILTERED-non-US (city/country lima): Human Resources Jobs in Oakville at Ford Motor Com
+   [LEARNED] +8 (test+8) Mid-Level SAP S/4HANA Test Automation Engineer
+   [LEARNED] +7 (inc+7) QA Automation with Database Testing - ValueLabs, I
+   [LEARNED] +4 (qa engineer+4) QA Engineer - Dexian LLC - Tampa, FL, US
+   [LEARNED] +4 (qa engineer+4) Lead QA Engineer - Remote / Telecommute - Cynet Sy
+   [LEARNED] +10 (senior+10) Senior Healthcare QA Engineer - Remote / Telecommu
+   [LEARNED] +4 (qa engineer+4) Data QA Engineer - Data Contracts - USC
+   [LEARNED] +10 (senior+10) Senior Healthcare QA Engineer - People Force Consu
+   [LEARNED] +7 (inc+7) QA ENGINEER - AaraTechnologies Inc - Hybrid in New
+   [LEARNED] +8 (test+8) Test Automation Engineer (Playwright) Only W2
+   [DEBUG] Serper FILTERED-searchpage: Software Qa jobs in Remote
+   [DEBUG] Serper FILTERED-searchpage: Quality assurance engineer jobs in Remote - Freela
+   [DEBUG] Serper FILTERED-non-US (city/country spain): Remote QA Engineer Jobs in Spain (€56K to €66K)
+   [LEARNED] +10 (assurance engineer+10) Quality Assurance Engineer - NantIQ at NantHealth,
+   [LEARNED] +10 (assurance engineer+10) Quality Assurance Engineer at Remote Leverage
+   [LEARNED] +10 (assurance engineer+10) Software Quality Assurance Engineer - Remote, Entr
+   [LEARNED] +6 (tester+6) Junior Software Tester - Remote, No Experience Nec
+   [LEARNED] +6 (tester+6) Software Tester - Fully Remote Job [REMOTE] - Merc
+   [DEBUG] Serper FILTERED-searchpage: Software tester remote part time jobs
+   [LEARNED] +6 (tester+6) Entry Level Software Tester / QA Tester (Remote - 
+   [LEARNED] +6 (tester+6) Entry Level Software QA Tester - Remote, No Experi
+   [DEBUG] Serper FILTERED-non-US (city/country india): Latest QA Jobs Today – Manual, Automation & Remote
+   [DEBUG] Serper FILTERED-non-US (city/country bangalore): QA Engineer Jobs in India: 100+ at Product Compani
+   [DEBUG] Serper FILTERED-searchpage: 83 scrum master jobs in Chennai, December 2026 | G
+   [DEBUG] Serper FILTERED-non-US (city/country bangalore): 1,350+ Product Company Jobs in Bangalore | ₹12-50 
+   [DEBUG] Serper FILTERED-non-US (city/country united kingdom): Senior QA Engineer - Jobgether
+   [LEARNED] +2 (qa+2) QA Automation Engineer - Remote at Torentify
+   [DEBUG] Serper FILTERED-non-US (city/country india): Remote QA Automation Engineer Jobs in India
+   [DEBUG] Serper FILTERED-searchpage: Qa automation engineer jobs in Remote
+   [LEARNED] +8 (test+8) VetsEZ - Test Automation Engineer (Remote Opportun
+   [LEARNED] +2 (qa+2) QA Automation Engineer -EviCore - Remote
+   [LEARNED] +2 (qa+2) QA Automation Engineer (Remote) at KALSOFT
+   [LEARNED] +10 (senior+10) Senior QA Automation Engineer - Futuremindz llc - 
+   [LEARNED] +8 (test+8) Test Automation Engineer in | Careers at Remote - 
+   [DEBUG] Serper FILTERED-searchpage: Test Lead jobs in Remote
+   [DEBUG] Serper FILTERED-listing-title: 61 remote QA lead jobs in the US (December 2026)
+   [DEBUG] Serper FILTERED-searchpage: 214 Qa Lead Job Vacancies In Remote
+   [DEBUG] Serper FILTERED-non-US (city/country india): Best Software Testing Jobs in India in 2026
+   [DEBUG] Serper FILTERED-non-US (city/country india): Test Lead Job Remote India | Career at DXC Luxoft
+   [LEARNED] +8 (test+8) Agile QA Test Lead - Remote, No Experience Necessa
+   [LEARNED] +10 (senior+10) Senior QA Lead: Test Strategy, Release Quality (Re
+   [LEARNED] +2 (qa+2) Automation QA Lead
+   [LEARNED] +2 (qa+2) QA Lead at Version 1
+   [DEBUG] Serper FILTERED-searchpage: Qa tester jobs in Lake Lotawana, MO
+   [DEBUG] Serper FILTERED-searchpage: 49 Qa automation engineer jobs in Overland Park, K
+   [DEBUG] Serper FILTERED-searchpage: Now Hiring: 25 Senior Test Engineer Jobs in Grandv
+   [DEBUG] Serper FILTERED-searchpage: Project Manager - QA/QC - Kansas City, MO
+   [LEARNED] +8 (test+8) Test Engineer Jobs and Careers at Leidos in New Je
+   [DEBUG] Serper FILTERED-searchpage: Sdet ai ai test engineer jobs in Toronto, ON
+   [DEBUG] Serper FILTERED-non-US (urlpath india): Remote Software Development Engineer in Test (SDET
+   [DEBUG] Serper FILTERED-non-US (city/country canada): AI Agent Tester (Remote) at Crewlia — Canada
+   [DEBUG] Serper FILTERED-non-US (city/country united kingdom): QA Automation Engineer, Oracle ERP at Discord
+   [DEBUG] Serper FILTERED-non-US (city/country poland): Remote Software Testing Jobs Hiring In Poland
+   [DEBUG] Serper FILTERED-non-US (city/country bangalore): AI Test Engineer (GenAI Testing) – Bangalore | 5–…
+   [DEBUG] Serper FILTERED-searchpage: Ai Automation Engineer Remote jobs in Remote
+   [LEARNED] +1 (inc+7, ai-6) AI Automation Engineer (Remote) at Kforce Inc
+   [LEARNED] -6 (ai-6) AI Automation Engineer - Developer Experience
+   [DEBUG] Serper FILTERED-non-US (linkedin-country za): AI Integration Engineer (Remote, Pretoria) - Jobs
+   [LEARNED] -6 (ai-6) Remote AI Integration Engineer at P99Soft
+   [OK] Google Jobs: 11 relevant jobs found
+   [ATS] descriptions fetched: 8 enriched, 12 failed, 25 attempted
+   [US-SHADOW] 0 of 0 full-description postings had no positive US signal (logged only -> logs/us_signal_shadow.log)
+[SEARCH] Searching TheirStack (trial)...
+   [DEBUG] TheirStack status 200
+   [DEBUG] TheirStack REJECTED (title (score=0, track=, n/a)): Senior Software Development Engineer in Test | Remote, Huntsville, AL | posted=2026-12-18
+   [DEBUG] TheirStack REJECTED (title (score=0, track=, n/a)): Senior Manager, Quality Engineering | Remote | posted=2026-12-18
+   [LEARNED] +6 (tester+6) Automation Tester - Level II - REMOTE
+   [LEARNED] +10 (performance+10) Performance Test Engineer
+   [DEBUG] TheirStack REJECTED (blocked-site/company (score=310, track=Performance Engineering, none:no-seniority-signal-found)): Performance Test Engineer | Remote, Arlington, VA | posted=2026-12-18
+   [OK] TheirStack: 6 raw, 1 relevant
+   [SOURCE-EVAL] TheirStack: 1 relevant, 1 NOT found by Google Jobs
+      unique: Automation Tester - Level II - REMOTE @ Sligo Software Solutions 
+   [DEBUG] FILTERED-payfloor (no parseable ≥$25/hr pay): Automation Tester - Level II - REMOTE | salary text: ''
+   [DEBUG] FILTERED-payfloor (no parseable ≥$25/hr pay): Systems & Automation Analyst Job in Kansas City, M | salary text: ''
+   [DEBUG] FILTERED-payfloor (no parseable ≥$25/hr pay): Entry Level Software QA Tester - Remote, No Experi | salary text: ''
+[OK] Removed 3 Remote Income Floor job(s) below their pay floor ($25/hr remote, $30/hr KC-hybrid) or with unparseable pay
+[OK] Removed 3 duplicate jobs already sent previously
+
+=======================================================
+[STATS] Total relevant jobs found: 6
+   [WARN] Claude API returned no text block: {'model': 'claude-haiku-5-5', 'id': 'msg_011CiBXVuLZEPiDKkwHhWjMh', 'type': 'message', 'role': 'assistant', 'content': [{'type': 'thinking', 'thinking': '', 'signature': 'CAQSixAKEwgkGAI4AUIIdGhpbmtpb
+   [WARN] Fit model claude-haiku-5-5 failed; falling back to claude-haiku-4-5-20251001
+[OK] Ran fit evaluation on 6 AI-track job(s) (6 succeeded, 0 empty/failed)
+[OK] gap stretch: 1 candidates exceeded cap of 0 — top 0 kept, 1 dropped
+[OK] gap unknown: 3 candidates exceeded cap of 2 — top 2 kept, 1 dropped
+[STATS] Found 6 jobs total
+[STATS] Pool A (Performance/AI): sending top 0 of 0 candidates
+[STATS] Pool B (QA Automation/Remote Income Floor): sending top 4 of 6 candidates
+=======================================================
+
+[STATS] Generating cover letters for 4 jobs...
+
+  [01] Score: 84 | Tier:Strong Fit    | Google Jobs | SQA Analyst - CEP
+        CEP | https://www.horizontaltalent.com/job-board/77238
+        [FIT] **Strong Fit** — *Senior QA* test planning role, *remote* and squarely in his testing background; _automation scripting_...
+
+  [02] Score: 45 | Tier:Strong Fit    | Google Jobs | Quality Assurance Engineer - NantIQ at NantHealth,
+        NantHealth | https://www.kariaa.com/jobs/quality-assurance-engineer-remot
+        [FIT] **Strong Fit** — *Remote* QA Engineer role with *manual and automated testing*; minor _automation stack unspecified_ but...
+
+  [03] Score: 68 | Tier:Unknown Fit   | Google Jobs | Test Engineer Jobs and Careers at Leidos in New Je
+        N/A | https://careers.leidos.com/job/new-jersey/test-engineer/4681
+        [FIT] **Unknown Fit** — no job description available; check the posting before applying....
+
+  [04] Score: 45 | Tier:Unknown Fit   | Google Jobs | Software Quality Assurance Engineer - Remote, Entr
+        N/A | https://testerjobusa.wpcomstaging.com/software-quality-assur
+        [FIT] **Unknown Fit** — no job description available; check the posting before applying....
+
+[OK] Saved 4 sent job URLs to seen_jobs.json
+[OK] 2 additional jobs will appear in tomorrow's report
+
+[OK] Results saved to: C:\Users\haric\Jobsearch\json_files\job_results.json
+[SEARCH] Searching Amazon Jobs spotlight...
+   [DEBUG] Amazon Jobs /resolve: links not released yet, retrying in 8s
+   [LEARNED] +10 (assurance engineer+10) Senior Quality Assurance Engineer, Systems V&V, Ad
+   [DEBUG] Amazon FILTERED-title-lane: Security Engineer, PaySec, StoreSec - Job ID: 10611590
+   [DEBUG] Amazon FILTERED-title-lane: Robotics Field Hardware Support Engineer, Robotics ...
+   [OK] Amazon Jobs: 1 relevant jobs found (10-day window)
+[STATS] Generating fit analysis for 1 AI-track Amazon Spotlight job(s)...
+        [FIT-AMZ] **Decent Fit** — No description, but you *applied* to 2 near-identical jobs, e.g. "Quality Assurance Engineer I, Mechatr...
+
+[EMAIL] Sending email notification...
+   [OK] Saved 4 regular + 1 Amazon jobs to today_jobs.json
+   [OK] Archived to today_jobs_2026-12-19.json
+   [OK] Archived to today_jobs_run_20261219_120530.json (token sync source)
+   [OK] Persisted 1 Amazon jobs to job_decisions.json
+[OK] Rotated 3 legacy today_jobs archive(s) older than 30 days into archive_today_jobs/
+   Email sent to harichardson68@gmail.com
+=======================================================
+TOP 3 MATCHES WITH COVER LETTERS
+=======================================================
+
+[TOP] [84 pts] SQA Analyst - CEP
+   Company : CEP
+   Source  : Google Jobs
+   URL     : https://www.horizontaltalent.com/job-board/77238
+   Keywords: test plans, java, agile, career-qa-title, javascript
+
+--- FIT ANALYSIS ---
+**Strong Fit** — *Senior QA* test planning role, *remote* and squarely in his testing background; _automation scripting_ and _AccelQ_ are the minor gaps.
+
+--- COVER LETTER ---
+Dear Hiring Manager,
+
+I'm writing to apply for the SQA Analyst role at CEP. With over 24 years of IT experience spanning software testing, quality assurance, and production support, I bring a steady, detail-oriented approach to test plans, java, agile, javascript that translates directly to this role.
+
+Throughout my career — including as a Senior Performance Test Engineer and earlier hands-on QA and development work — I've built test plans, tracked defects, and worked closely with development teams to ensure releases meet quality standards before they reach production. I'm comfortable picking up new tools quickly and have a strong track record of reliability and follow-through.
+
+I'm available immediately for remote work and would welcome the opportunity to bring that same reliability to your team.
+
+Best regards,
+Hans Richardson
+Lee's Summit, MO | linkedin.com/in/hans-richardson
+
+----------------------------------------
+
+[TOP] [45 pts] Quality Assurance Engineer - NantIQ at NantHealth, Remote
+   Company : NantHealth
+   Source  : Google Jobs
+   URL     : https://www.kariaa.com/jobs/quality-assurance-engineer-remote-nantiq-e1a1b257-652f-50bb-882f-ea7cd2ec6b41
+   Keywords: career-qa-title
+
+--- FIT ANALYSIS ---
+**Strong Fit** — *Remote* QA Engineer role with *manual and automated testing*; minor _automation stack unspecified_ but squarely in his wheelhouse.
+
+--- COVER LETTER ---
+Dear Hiring Manager,
+
+I'm writing to apply for the Quality Assurance Engineer role at NantHealth. With over 24 years of IT experience spanning software testing, quality assurance, and production support, I bring a steady, detail-oriented approach to test planning, test case design, defect tracking that translates directly to this role.
+
+Throughout my career — including as a Senior Performance Test Engineer and earlier hands-on QA and development work — I've built test plans, tracked defects, and worked closely with development teams to ensure releases meet quality standards before they reach production. I'm comfortable picking up new tools quickly and have a strong track record of reliability and follow-through.
+
+I'm available immediately for remote work and would welcome the opportunity to bring that same reliability to your team.
+
+Best regards,
+Hans Richardson
+Lee's Summit, MO | linkedin.com/in/hans-richardson
+
+----------------------------------------
+
+[TOP] [68 pts] Test Engineer Jobs and Careers at Leidos in New Jersey
+   Company : N/A
+   Source  : Google Jobs
+   URL     : https://careers.leidos.com/job/new-jersey/test-engineer/46819/104787301600
+   Keywords: career-qa-title
+
+--- FIT ANALYSIS ---
+**Unknown Fit** — no job description available; check the posting before applying.
+
+--- COVER LETTER ---
+[No cover letter generated — posting details unavailable (missing company or description). Open the posting first; regenerate once you've confirmed it's a real, open role.]
+----------------------------------------
+
+[LOGS] Snapshotting run logs...
