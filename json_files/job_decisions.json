@@ -19684,9 +19684,84 @@
   ],
   "2026-12-19": [
     {
+      "job_id": "d84dd965ad",
+      "number": "G1",
+      "title": "SQA Analyst - CEP",
+      "company": "CEP",
+      "track": "QA Automation",
+      "score": 84,
+      "url": "https://www.horizontaltalent.com/job-board/77238",
+      "matched_keywords": [
+        "test plans",
+        "java",
+        "agile",
+        "career-qa-title",
+        "javascript"
+      ],
+      "source": "Google Jobs",
+      "query": "\"QA\" OR \"test engineer\" OR \"software tester\" \"Kansas City\"",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-19 23:00"
+    },
+    {
+      "job_id": "a043bf934c",
+      "number": "G2",
+      "title": "Quality Assurance Engineer - NantIQ at NantHealth, Remote",
+      "company": "NantHealth",
+      "track": "QA Automation",
+      "score": 45,
+      "url": "https://www.kariaa.com/jobs/quality-assurance-engineer-remote-nantiq-e1a1b257-652f-50bb-882f-ea7cd2ec6b41",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"quality assurance engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-19 23:00"
+    },
+    {
+      "job_id": "01cdf7ece6",
+      "number": "G3",
+      "title": "Test Engineer Jobs and Careers at Leidos in New Jersey",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 68,
+      "url": "https://careers.leidos.com/job/new-jersey/test-engineer/46819/104787301600",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"QA\" OR \"test engineer\" OR \"software tester\" \"Kansas City\"",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-19 23:00"
+    },
+    {
+      "job_id": "d80a2a8be5",
+      "number": "G4",
+      "title": "Software Quality Assurance Engineer - Remote, Entry Level",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 45,
+      "url": "https://testerjobusa.wpcomstaging.com/software-quality-assurance-engineer-remote-entry-level/",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"quality assurance engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-19 23:00"
+    },
+    {
       "job_id": "f017c08c10",
       "number": "A1",
-      "number_display": "A1",
       "title": "Senior Quality Assurance Engineer, Systems V&V, Advanced ...",
       "company": "Amazon",
       "track": "QA Automation",
@@ -19696,17 +19771,11 @@
         "career-qa-title"
       ],
       "source": "Amazon Jobs",
-      "is_amazon": true,
-      "fit_tier": "Decent Fit",
-      "fit_analysis": "**Decent Fit** \u2014 No description, but you *applied* to 2 near-identical jobs, e.g. \"Quality Assurance Engineer I, Mechatronics and ...\".",
-      "decision": "pending",
-      "reason": "",
-      "detection_method": "auto",
-      "confidence": 1.0,
-      "notes": "",
-      "reviewed": false,
-      "reviewed_date": "",
-      "recorded_at": "2026-12-19T12:05:30.108541"
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-19 23:00"
     }
   ]
 }
