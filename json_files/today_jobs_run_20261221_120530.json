@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-21",
+  "run_id": "20261221_120530",
+  "jobs": [
+    {
+      "job_id": "ac1b99bcf8",
+      "number": "G1",
+      "number_display": "G1",
+      "token": "11870827c3",
+      "run_id": "20261221_120530",
+      "title": "Quality Assurance Tester - Web & App (Work From Home)",
+      "company": "ARV systems",
+      "track": "Gap Track",
+      "score": 228,
+      "url": "http://www.indeed.com/job/quality-assurance-tester-web-app-work-home-aa11485cf3f0266e",
+      "matched_keywords": [
+        "aws",
+        "selenium",
+        "scrum",
+        "performance test",
+        "javascript",
+        "ci/cd",
+        "loadrunner",
+        "jira",
+        "agile",
+        "java",
+        "test plans",
+        "jenkins",
+        "performance testing",
+        "python",
+        "sql",
+        "test cases"
+      ],
+      "source": "TheirStack",
+      "is_amazon": false,
+      "fit_tier": "Excellent Fit",
+      "fit_analysis": "**Excellent Fit** \u2014 *Remote* QA tester role with *LoadRunner/performance testing* expertise, *Selenium* familiarity, and direct test-plan/ALM background; $38\u201346/hr well above floor.",
+      "level_signal": "none:no-seniority-signal-found",
+      "query": ""
+    },
+    {
+      "job_id": "04925c2eec",
+      "number": "G2",
+      "number_display": "G2",
+      "token": "4babfb8549",
+      "run_id": "20261221_120530",
+      "title": "Quality Assurance Engineer | Remote | NantIQ at NantWorks",
+      "company": "NantWorks",
+      "track": "QA Automation",
+      "score": 93,
+      "url": "https://www.qajobboard.com/jobs/quality-assurance-engineer-remote-nantiq-71010dd3",
+      "matched_keywords": [
+        "regression testing",
+        "manual testing",
+        "career-qa-title",
+        "uat",
+        "test plans"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Excellent Fit",
+      "fit_analysis": "**Excellent Fit** \u2014 *Remote* manual and regression testing role with *UAT and test planning*; straightforward QA match requiring minimal ramp-up.",
+      "level_signal": "career-qa-title",
+      "query": "\"quality assurance engineer\" remote"
+    },
+    {
+      "job_id": "52f93be2b9",
+      "number": "G3",
+      "number_display": "G3",
+      "token": "6b1c095097",
+      "run_id": "20261221_120530",
+      "title": "Healthcare Claims Automation API Tester (EDI(Payer) ...",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 84,
+      "url": "https://www.indeed.com/viewjob?jk=642489e59effe52e",
+      "matched_keywords": [
+        "java",
+        "selenium",
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"API test engineer\" OR \"API tester\" remote"
+    }
+  ]
+}

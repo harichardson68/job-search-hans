@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-19T23:00:14",
+  "generated_at": "2026-12-20T23:00:15",
   "labeled_weighted": {
-    "applied": 46.7,
-    "rejected": 37.5
+    "applied": 46.3,
+    "rejected": 37.2
   },
   "settings": {
     "half_life_days": 90,
@@ -17,27 +17,27 @@
     "agentic": {
       "adj": -9,
       "applied_w": 3.5,
-      "rejected_w": 9.9
+      "rejected_w": 9.8
     },
     "ai engineer": {
       "adj": -7,
       "applied_w": 4.2,
-      "rejected_w": 8.8
+      "rejected_w": 8.7
     },
     "agentic ai": {
       "adj": -7,
       "applied_w": 2.1,
       "rejected_w": 5.3
     },
+    "ai": {
+      "adj": -6,
+      "applied_w": 11.8,
+      "rejected_w": 21.5
+    },
     "solutions": {
       "adj": -6,
       "applied_w": 1.9,
       "rejected_w": 3.7
-    },
-    "ai": {
-      "adj": -6,
-      "applied_w": 11.9,
-      "rejected_w": 21.7
     },
     "ai automation": {
       "adj": -1,
@@ -46,48 +46,48 @@
     },
     "software": {
       "adj": 1,
-      "applied_w": 4.7,
+      "applied_w": 4.6,
       "rejected_w": 2.8
     },
     "qa": {
       "adj": 2,
-      "applied_w": 6.5,
+      "applied_w": 6.4,
       "rejected_w": 3.5
     },
     "qa engineer": {
-      "adj": 4,
+      "adj": 3,
       "applied_w": 4.9,
       "rejected_w": 2.1
     },
     "tester": {
       "adj": 6,
-      "applied_w": 8.6,
-      "rejected_w": 2.7
+      "applied_w": 8.5,
+      "rejected_w": 2.6
     },
     "performance engineer": {
       "adj": 7,
-      "applied_w": 4.5,
-      "rejected_w": 0.8
+      "applied_w": 4.4,
+      "rejected_w": 0.7
     },
     "quality": {
       "adj": 7,
-      "applied_w": 8.3,
+      "applied_w": 8.2,
       "rejected_w": 2.2
     },
     "inc": {
       "adj": 7,
-      "applied_w": 6.0,
+      "applied_w": 5.9,
       "rejected_w": 1.3
+    },
+    "test": {
+      "adj": 7,
+      "applied_w": 7.1,
+      "rejected_w": 1.6
     },
     "assurance": {
       "adj": 8,
       "applied_w": 7.6,
       "rejected_w": 1.5
-    },
-    "test": {
-      "adj": 8,
-      "applied_w": 7.1,
-      "rejected_w": 1.6
     },
     "quality assurance": {
       "adj": 8,
@@ -99,19 +99,19 @@
       "applied_w": 7.7,
       "rejected_w": 0.0
     },
-    "performance": {
-      "adj": 10,
-      "applied_w": 15.7,
-      "rejected_w": 1.1
-    },
     "performance tester": {
       "adj": 10,
-      "applied_w": 6.2,
+      "applied_w": 6.1,
       "rejected_w": 0.4
+    },
+    "performance": {
+      "adj": 10,
+      "applied_w": 15.6,
+      "rejected_w": 1.1
     },
     "assurance engineer": {
       "adj": 10,
-      "applied_w": 6.9,
+      "applied_w": 6.8,
       "rejected_w": 0.9
     }
   },
@@ -148,10 +148,10 @@
       "last_seen": "2026-12-19"
     },
     "\"software tester\" remote -manual": {
-      "shown": 9,
+      "shown": 10,
       "applied": 2,
       "rejected": 0,
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-20"
     },
     "site:boards.greenhouse.io \"QA engineer\" remote": {
       "shown": 2,
@@ -202,10 +202,10 @@
       "last_seen": "2026-12-05"
     },
     "\"test lead\" OR \"QA lead\" software remote": {
-      "shown": 5,
+      "shown": 6,
       "applied": 1,
       "rejected": 0,
-      "last_seen": "2026-12-17"
+      "last_seen": "2026-12-20"
     },
     "\"LoadRunner Enterprise\" OR \"LoadRunner Cloud\" remote": {
       "shown": 4,
@@ -304,10 +304,10 @@
       "last_seen": "2026-11-08"
     },
     "\"test automation engineer\" OR \"QA automation engineer\" remote": {
-      "shown": 14,
+      "shown": 16,
       "applied": 0,
       "rejected": 0,
-      "last_seen": "2026-12-16"
+      "last_seen": "2026-12-20"
     },
     "\"AI QA engineer\" OR \"AI test engineer\" OR \"AI SDET\" remote": {
       "shown": 6,
