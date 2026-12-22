@@ -19931,5 +19931,82 @@
       "raw_decision": "",
       "timestamp": "2026-12-20 23:00"
     }
+  ],
+  "2026-12-21": [
+    {
+      "job_id": "ac1b99bcf8",
+      "number": "G1",
+      "title": "Quality Assurance Tester - Web & App (Work From Home)",
+      "company": "ARV systems",
+      "track": "Gap Track",
+      "score": 228,
+      "url": "http://www.indeed.com/job/quality-assurance-tester-web-app-work-home-aa11485cf3f0266e",
+      "matched_keywords": [
+        "aws",
+        "selenium",
+        "scrum",
+        "performance test",
+        "javascript",
+        "ci/cd",
+        "loadrunner",
+        "jira",
+        "agile",
+        "java",
+        "test plans",
+        "jenkins",
+        "performance testing",
+        "python",
+        "sql",
+        "test cases"
+      ],
+      "source": "TheirStack",
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-21 23:00"
+    },
+    {
+      "job_id": "04925c2eec",
+      "number": "G2",
+      "title": "Quality Assurance Engineer | Remote | NantIQ at NantWorks",
+      "company": "NantWorks",
+      "track": "QA Automation",
+      "score": 93,
+      "url": "https://www.qajobboard.com/jobs/quality-assurance-engineer-remote-nantiq-71010dd3",
+      "matched_keywords": [
+        "regression testing",
+        "manual testing",
+        "career-qa-title",
+        "uat",
+        "test plans"
+      ],
+      "source": "Google Jobs",
+      "query": "\"quality assurance engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-21 23:00"
+    },
+    {
+      "job_id": "52f93be2b9",
+      "number": "G3",
+      "title": "Healthcare Claims Automation API Tester (EDI(Payer) ...",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 84,
+      "url": "https://www.indeed.com/viewjob?jk=642489e59effe52e",
+      "matched_keywords": [
+        "java",
+        "selenium",
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"API test engineer\" OR \"API tester\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-21 23:00"
+    }
   ]
 }
