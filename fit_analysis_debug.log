@@ -7240,3 +7240,43 @@
 2026-12-21 12:04:16,267 INFO [FIT-OK] id=https://www.qajobboard.com/jobs/quality-assurance-engineer-remote-nantiq-71010dd3 title='Quality Assurance Engineer | Remote | NantIQ at NantWorks' source=Google Jobs score=93 tier=Excellent Fit
 2026-12-21 12:04:16,567 INFO [FIT-SKIP] id=https://www.indeed.com/viewjob?jk=642489e59effe52e title='Healthcare Claims Automation API Tester (EDI(Payer) ...' reason=no_description
 2026-12-21 12:04:18,229 INFO [FIT-OK] id=https://careers.labcorp.com/test-automation-engineer-i/job/2642828 title='Test Automation Engineer I in Raleigh' source=Google Jobs score=63 tier=Stretch Fit
+2026-12-23 12:03:03,176 INFO [ATS-FAIL] https://www.careerbuilder.com/job-details/test-engineer-iii-richmond-va--1fd9770e-3060-4fcf-87df-8a5629db94a9 403 Client Error: HTTP Forbidden for url: https://www.careerbuilder.com/job-details/test-engineer-iii-richmond-va--1fd9770e-3060-4fcf-87df-8a5629db94a9
+2026-12-23 12:03:06,360 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/entry-level-software-tester-remote-no-experience-necessary-2/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/entry-level-software-tester-remote-no-experience-necessary-2/
+2026-12-23 12:03:06,849 INFO [ATS-FAIL] https://www.indeed.com/viewjob?jk=642489e59effe52e 401 Client Error: Unauthorized for url: https://www.indeed.com/viewjob?jk=642489e59effe52e
+2026-12-23 12:03:12,212 INFO [ATS-FAIL] https://www.indeed.com/viewjob?jk=8890be18db9674ac 401 Client Error: Unauthorized for url: https://www.indeed.com/viewjob?jk=8890be18db9674ac
+2026-12-23 12:04:17,970 INFO No device provided, using cpu
+2026-12-23 12:04:18,501 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:18,502 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-23 12:04:18,508 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:18,572 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:18,578 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:18,588 INFO Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-23 12:04:18,636 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:18,642 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:18,691 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:18,698 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-12-23 12:04:18,767 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:18,774 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:18,824 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:18,831 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:18,881 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-12-23 12:04:18,957 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:18,965 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:19,351 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-12-23 12:04:19,400 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-23 12:04:19,450 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-23 12:04:19,501 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-23 12:04:19,553 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:19,563 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:19,635 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:19,645 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:19,703 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:19,712 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:19,772 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:19,781 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:19,893 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-23 12:04:19,960 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-23 12:04:20,200 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-23 12:04:20,208 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-12-23 12:04:20,279 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-23 12:04:22,311 INFO [FIT-SKIP] id=https://careers.leidos.com/job/fort-shafter/senior-test-engineer/46819/104892454464 title='Senior Test Engineer Jobs and Careers at Leidos in Fort ...' reason=no_description

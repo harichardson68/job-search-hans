@@ -20008,5 +20008,25 @@
       "raw_decision": "",
       "timestamp": "2026-12-21 23:00"
     }
+  ],
+  "2026-12-23": [
+    {
+      "job_id": "b99c94c009",
+      "number": "G1",
+      "title": "Senior Test Engineer Jobs and Careers at Leidos in Fort ...",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 70,
+      "url": "https://careers.leidos.com/job/fort-shafter/senior-test-engineer/46819/104892454464",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"QA\" OR \"test engineer\" OR \"software tester\" \"Kansas City\"",
+      "decision": "applied",
+      "reason": null,
+      "raw_decision": "Applied",
+      "timestamp": "2026-12-23 23:00"
+    }
   ]
 }
