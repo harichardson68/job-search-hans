@@ -1,0 +1,31 @@
+{
+  "date": "2026-12-24",
+  "run_id": "20261224_120501",
+  "jobs": [
+    {
+      "job_id": "4cfea3e9b7",
+      "number": "1",
+      "number_display": "1",
+      "token": "8b6dcba8cc",
+      "run_id": "20261224_120501",
+      "title": "IT Automated Performance Tester Job [REMOTE]",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 215,
+      "url": "https://www.monster.com/job-openings/it-automated-performance-tester-va--70c3bf4c-4dd7-40c8-9b37-f12334bd9193",
+      "matched_keywords": [
+        "loadrunner",
+        "performance tester",
+        "jmeter",
+        "performance test",
+        "vugen"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "none:no-seniority-signal-found",
+      "query": "\"performance engineer\" \"jmeter\" remote"
+    }
+  ]
+}
