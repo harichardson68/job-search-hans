@@ -20052,5 +20052,44 @@
       "raw_decision": "",
       "timestamp": "2026-12-24 23:00"
     }
+  ],
+  "2026-12-25": [
+    {
+      "job_id": "0f2eb7d3f6",
+      "number": "G1",
+      "title": "API Test Engineer / QA Engineer - Jobfern",
+      "company": "Jobfern",
+      "track": "QA Automation",
+      "score": 71,
+      "url": "https://1812.7s.ct.ws/job/api-test-engineer-qa-engineer-e30564a5",
+      "matched_keywords": [
+        "career-qa-title",
+        "sql"
+      ],
+      "source": "Google Jobs",
+      "query": "\"API test engineer\" OR \"API tester\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-25 23:00"
+    },
+    {
+      "job_id": "69c3278345",
+      "number": "G2",
+      "title": "Junior Software QA Test Lead - Remote, No Experience ...",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 43,
+      "url": "https://testerjobusa.wpcomstaging.com/junior-software-qa-test-lead-remote-no-experience-necessary/",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test lead\" OR \"QA lead\" software remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-25 23:00"
+    }
   ]
 }
