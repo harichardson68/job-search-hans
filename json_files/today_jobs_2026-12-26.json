@@ -1,0 +1,79 @@
+{
+  "date": "2026-12-26",
+  "run_id": "20261226_120601",
+  "jobs": [
+    {
+      "job_id": "5d54475609",
+      "number": "G1",
+      "number_display": "G1",
+      "token": "4c17e7c293",
+      "run_id": "20261226_120601",
+      "title": "QA / Test Automation Engineer (Remote, United States)",
+      "company": "PingWind",
+      "track": "QA Automation",
+      "score": 141,
+      "url": "https://www.shecodes.io/jobs/qa-test-automation-engineer-pingwind-a45ebf",
+      "matched_keywords": [
+        "test plans",
+        "career-qa-title",
+        "ci/cd",
+        "regression testing",
+        "agile",
+        "rag",
+        "performance test",
+        "scalability",
+        "manual testing",
+        "aws",
+        "qa+performance"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Excellent Fit",
+      "fit_analysis": "**Excellent Fit** \u2014 *Remote federal QA role* with *performance testing* and *test automation*; Hans's LoadRunner expertise and 24 yrs QA background align directly.",
+      "level_signal": "none:no-seniority-signal-found",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote"
+    },
+    {
+      "job_id": "6fdb6156c3",
+      "number": "G2",
+      "number_display": "G2",
+      "token": "5984b79f0d",
+      "run_id": "20261226_120601",
+      "title": "Test Automation Engineer (Remote \u00b7 United States)",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 43,
+      "url": "https://career.io/job/remote-test-automation-engineer-herndon-soteria-342b945f40f88b9d2e74f545e070722e",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "none:no-seniority-signal-found",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote"
+    },
+    {
+      "job_id": "3d09589bbd",
+      "number": "G3",
+      "number_display": "G3",
+      "token": "709eaa88e4",
+      "run_id": "20261226_120601",
+      "title": "QA Automation Engineer, remote | 1065622 - Jobfern",
+      "company": "Jobfern",
+      "track": "QA Automation",
+      "score": 37,
+      "url": "https://1812.7s.ct.ws/job/qa-automation-engineer-remote-1065622-cc8d3f76",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote"
+    }
+  ]
+}
