@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-27",
+  "run_id": "20261227_120513",
+  "jobs": [
+    {
+      "job_id": "5e89d25c05",
+      "number": "G1",
+      "number_display": "G1",
+      "token": "4542565780",
+      "run_id": "20261227_120513",
+      "title": "REMOTE Automation Test Lead",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 43,
+      "url": "https://career.io/job/remote-remote-automation-test-lead-indianapolis-software-technology-2258cd0b82689585e79b1982843618e9",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"test lead\" OR \"QA lead\" software remote"
+    }
+  ]
+}
