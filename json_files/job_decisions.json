@@ -20091,5 +20091,71 @@
       "raw_decision": "",
       "timestamp": "2026-12-25 23:00"
     }
+  ],
+  "2026-12-26": [
+    {
+      "job_id": "5d54475609",
+      "number": "G1",
+      "title": "QA / Test Automation Engineer (Remote, United States)",
+      "company": "PingWind",
+      "track": "QA Automation",
+      "score": 141,
+      "url": "https://www.shecodes.io/jobs/qa-test-automation-engineer-pingwind-a45ebf",
+      "matched_keywords": [
+        "test plans",
+        "career-qa-title",
+        "ci/cd",
+        "regression testing",
+        "agile",
+        "rag",
+        "performance test",
+        "scalability",
+        "manual testing",
+        "aws",
+        "qa+performance"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-26 23:00"
+    },
+    {
+      "job_id": "6fdb6156c3",
+      "number": "G2",
+      "title": "Test Automation Engineer (Remote \u00b7 United States)",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 43,
+      "url": "https://career.io/job/remote-test-automation-engineer-herndon-soteria-342b945f40f88b9d2e74f545e070722e",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-26 23:00"
+    },
+    {
+      "job_id": "3d09589bbd",
+      "number": "G3",
+      "title": "QA Automation Engineer, remote | 1065622 - Jobfern",
+      "company": "Jobfern",
+      "track": "QA Automation",
+      "score": 37,
+      "url": "https://1812.7s.ct.ws/job/qa-automation-engineer-remote-1065622-cc8d3f76",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-26 23:00"
+    }
   ]
 }
