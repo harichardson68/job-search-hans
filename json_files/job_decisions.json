@@ -20175,7 +20175,9 @@
       "decision": "other",
       "reason": "Fee site",
       "raw_decision": "Other",
-      "timestamp": "2026-12-27 23:00"
+      "timestamp": "2026-12-27 23:00",
+      "reviewed": true,
+      "reviewed_date": "2026-12-28"
     }
   ]
 }
