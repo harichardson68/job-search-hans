@@ -7413,3 +7413,47 @@
 2026-12-26 12:05:50,416 INFO [FIT-OK] id=https://www.shecodes.io/jobs/qa-test-automation-engineer-pingwind-a45ebf title='QA / Test Automation Engineer (Remote, United States)' source=Google Jobs score=141 tier=Excellent Fit
 2026-12-26 12:05:50,666 INFO [FIT-SKIP] id=https://career.io/job/remote-test-automation-engineer-herndon-soteria-342b945f40f88b9d2e74f545e070722e title='Test Automation Engineer (Remote · United States)' reason=no_description
 2026-12-26 12:05:50,828 INFO [FIT-SKIP] id=https://1812.7s.ct.ws/job/qa-automation-engineer-remote-1065622-cc8d3f76 title='QA Automation Engineer, remote | 1065622 - Jobfern' reason=no_description
+2026-12-27 12:03:01,183 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/software-quality-assurance-engineer-remote-entry-level/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/software-quality-assurance-engineer-remote-entry-level/
+2026-12-27 12:03:04,144 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/entry-level-software-qa-tester-remote-no-experience-needed/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/entry-level-software-qa-tester-remote-no-experience-needed/
+2026-12-27 12:03:04,921 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/software-tester-entry-level-remote/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/software-tester-entry-level-remote/
+2026-12-27 12:03:06,302 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/entry-level-api-qa-tester-remote-no-degree-required/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/entry-level-api-qa-tester-remote-no-degree-required/
+2026-12-27 12:03:06,995 INFO [ATS-FAIL] https://1812.7s.ct.ws/job/api-test-engineer-qa-engineer-e30564a5 403 Client Error: Forbidden for url: https://1812.7s.ct.ws/job/api-test-engineer-qa-engineer-e30564a5
+2026-12-27 12:03:11,189 INFO [ATS-FAIL] https://www.monster.com/job-openings/test-automation-engineer--54d87a5e-6dda-4c67-bb89-38c420af0dd9 403 Client Error: HTTP Forbidden for url: https://www.monster.com/job-openings/test-automation-engineer--54d87a5e-6dda-4c67-bb89-38c420af0dd9
+2026-12-27 12:03:13,127 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/junior-software-qa-test-lead-remote-no-experience-necessary/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/junior-software-qa-test-lead-remote-no-experience-necessary/
+2026-12-27 12:03:16,198 INFO [ATS-FAIL] https://1812.7s.ct.ws/job/remote-remote-gtm-ai-systems-engineer-part-time-to-full-time-c5bdfc66 403 Client Error: Forbidden for url: https://1812.7s.ct.ws/job/remote-remote-gtm-ai-systems-engineer-part-time-to-full-time-c5bdfc66
+2026-12-27 12:04:45,183 INFO No device provided, using cpu
+2026-12-27 12:04:45,708 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:45,708 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-27 12:04:45,714 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:45,766 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:45,776 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:45,802 INFO Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-27 12:04:45,848 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:45,857 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:45,910 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:45,917 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-12-27 12:04:46,013 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:46,022 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:46,095 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:46,104 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:46,177 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-12-27 12:04:46,236 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:46,245 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:46,855 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-12-27 12:04:46,909 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-27 12:04:46,967 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-27 12:04:47,024 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-27 12:04:47,077 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:47,083 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:47,148 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:47,155 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:47,209 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:47,218 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:47,285 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:47,295 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:47,413 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-27 12:04:47,470 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-27 12:04:47,739 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-27 12:04:47,749 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-12-27 12:04:47,829 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-27 12:04:49,804 INFO [FIT-SKIP] id=https://career.io/job/remote-remote-automation-test-lead-indianapolis-software-technology-2258cd0b82689585e79b1982843618e9 title='REMOTE Automation Test Lead' reason=no_description
