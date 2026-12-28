@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-28",
+  "run_id": "20261228_120504",
+  "jobs": [
+    {
+      "job_id": "55b46cb381",
+      "number": "1",
+      "number_display": "1",
+      "token": "fef3366e8f",
+      "run_id": "20261228_120504",
+      "title": "Senior Performance Engineer \u2013 JMeter, JavaScript - Jobfern",
+      "company": "Jobfern",
+      "track": "Performance Engineering",
+      "score": 56,
+      "url": "https://1812.7s.ct.ws/job/senior-performance-engineer-jmeter-javascript-65091181",
+      "matched_keywords": [
+        "javascript",
+        "performance engineer",
+        "jmeter",
+        "java"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Decent Fit",
+      "fit_analysis": "**Decent Fit** \u2014 No description, but you *applied* to 2 near-identical jobs, e.g. \"Senior Performance Engineer- JMeter, JavaScript - Remote\".",
+      "level_signal": "none:no-seniority-signal-found",
+      "query": "\"performance engineer\" \"jmeter\" remote"
+    },
+    {
+      "job_id": "6499c42812",
+      "number": "G1",
+      "number_display": "G1",
+      "token": "ba82fadf64",
+      "run_id": "20261228_120504",
+      "title": "Entry Level Software Test Lead - Remote - Tester Job USA",
+      "company": "Tester Job USA",
+      "track": "QA Automation",
+      "score": 41,
+      "url": "https://testerjobusa.wpcomstaging.com/entry-level-software-test-lead-remote/",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"test lead\" OR \"QA lead\" software remote"
+    }
+  ]
+}
