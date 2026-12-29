@@ -20179,5 +20179,46 @@
       "reviewed": true,
       "reviewed_date": "2026-12-28"
     }
+  ],
+  "2026-12-28": [
+    {
+      "job_id": "55b46cb381",
+      "number": "1",
+      "title": "Senior Performance Engineer \u2013 JMeter, JavaScript - Jobfern",
+      "company": "Jobfern",
+      "track": "Performance Engineering",
+      "score": 56,
+      "url": "https://1812.7s.ct.ws/job/senior-performance-engineer-jmeter-javascript-65091181",
+      "matched_keywords": [
+        "javascript",
+        "performance engineer",
+        "jmeter",
+        "java"
+      ],
+      "source": "Google Jobs",
+      "query": "\"performance engineer\" \"jmeter\" remote",
+      "decision": "not_interested",
+      "reason": null,
+      "raw_decision": "Not Interested/Not a match",
+      "timestamp": "2026-12-28 23:00"
+    },
+    {
+      "job_id": "6499c42812",
+      "number": "G1",
+      "title": "Entry Level Software Test Lead - Remote - Tester Job USA",
+      "company": "Tester Job USA",
+      "track": "QA Automation",
+      "score": 41,
+      "url": "https://testerjobusa.wpcomstaging.com/entry-level-software-test-lead-remote/",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test lead\" OR \"QA lead\" software remote",
+      "decision": "not_interested",
+      "reason": null,
+      "raw_decision": "Not Interested/Not a match",
+      "timestamp": "2026-12-28 23:00"
+    }
   ]
 }
