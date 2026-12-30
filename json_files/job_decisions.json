@@ -20220,5 +20220,27 @@
       "raw_decision": "Not Interested/Not a match",
       "timestamp": "2026-12-28 23:00"
     }
+  ],
+  "2026-12-29": [
+    {
+      "job_id": "6c250c6472",
+      "number": "G1",
+      "title": "Entry Level QA Test Lead - Remote, No Experience Necessary",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 70,
+      "url": "https://testerjobusa.wpcomstaging.com/entry-level-qa-test-lead-remote-no-experience-necessary/",
+      "matched_keywords": [
+        "training provided",
+        "no experience necessary",
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test lead\" OR \"QA lead\" software remote",
+      "decision": "salary_too_low",
+      "reason": null,
+      "raw_decision": "Salary Too Low",
+      "timestamp": "2026-12-29 23:00"
+    }
   ]
 }
