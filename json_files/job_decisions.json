@@ -20242,5 +20242,67 @@
       "raw_decision": "Salary Too Low",
       "timestamp": "2026-12-29 23:00"
     }
+  ],
+  "2026-12-30": [
+    {
+      "job_id": "77841f6c16",
+      "number": "1",
+      "title": "Senior Performance & Scalability Engineer",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 53,
+      "url": "https://www.keyfactor.com/jobs/keyfactorinc/senior-performance-scalability-engineer/?gh_jid=6293830004",
+      "matched_keywords": [
+        "jmeter",
+        "scalability",
+        "k6"
+      ],
+      "source": "Google Jobs",
+      "query": "\"neoload\" OR \"blazemeter\" OR \"k6\" OR \"gatling\" performance remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-30 23:00"
+    },
+    {
+      "job_id": "ebd931a699",
+      "number": "G1",
+      "title": "Quality Assurance Engineer",
+      "company": "Pavago",
+      "track": "QA Automation",
+      "score": 253,
+      "url": "https://apply.workable.com/j/EB1216F17C",
+      "matched_keywords": [
+        "career-qa-title",
+        "jmeter",
+        "postman",
+        "cypress",
+        "selenium",
+        "test cases",
+        "defect tracking",
+        "jenkins",
+        "qa+performance",
+        "uat",
+        "test plans",
+        "jira",
+        "github actions",
+        "agile",
+        "functional testing",
+        "manual testing",
+        "rag",
+        "ci/cd",
+        "testrail",
+        "locust",
+        "api testing",
+        "regression testing",
+        "zephyr"
+      ],
+      "source": "TheirStack",
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-30 23:00"
+    }
   ]
 }
