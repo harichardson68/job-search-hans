@@ -33,3 +33,4 @@ UnicodeEncodeError: 'charmap' codec can't encode character '\u2265' in position 
 [2026-11-27 12:05:43] [job_search.py] Amazon Jobs: dropped 8 unresolvable goto result(s)
 [2026-12-06 12:01:52] [job_search.py] Google Jobs /resolve HTTP 503: Service Unavailable
 [2026-12-06 12:01:57] [job_search.py] Google Jobs: dropped 7 unresolvable goto result(s)
+[2026-12-22 12:02:03] [job_search.py] git pull failed: Command '['git', 'pull']' timed out after 60 seconds
