@@ -20304,5 +20304,25 @@
       "raw_decision": "",
       "timestamp": "2026-12-30 23:00"
     }
+  ],
+  "2026-12-31": [
+    {
+      "job_id": "1f39c1a6a3",
+      "number": "G1",
+      "title": "QA Lead | Jobfern",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 35,
+      "url": "https://1812.7s.ct.ws/job/qa-lead-17",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test lead\" OR \"QA lead\" software remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2026-12-31 23:00"
+    }
   ]
 }

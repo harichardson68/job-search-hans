@@ -7598,3 +7598,52 @@
 2026-12-30 12:04:32,680 INFO [FIT-PRECEDENT] id=https://apply.workable.com/j/EB1216F17C title='Quality Assurance Engineer' verdict=pos evidence=[('Quality Assurance Engineer (Remote)', 'applied', 0.83), ('Quality Assurance Engineer I, Mechatroni', 'applied', 0.8)]
 2026-12-30 12:04:38,562 INFO [FIT-OK] id=https://apply.workable.com/j/EB1216F17C title='Quality Assurance Engineer' source=TheirStack score=253 tier=Excellent Fit
 2026-12-30 12:04:38,806 INFO [FIT-SKIP] id=https://www.keyfactor.com/jobs/keyfactorinc/senior-performance-scalability-engineer/?gh_jid=6293830004 title='Senior Performance & Scalability Engineer' reason=no_description
+2026-12-31 12:01:29,375 INFO [ATS-FAIL] https://1812.7s.ct.ws/job/senior-performance-engineer-jmeter-javascript-65091181 403 Client Error: Forbidden for url: https://1812.7s.ct.ws/job/senior-performance-engineer-jmeter-javascript-65091181
+2026-12-31 12:01:30,173 INFO [ATS-FAIL] https://wearedistributed.org/job/performance-test-engineer-iei8d 403 Client Error: Forbidden for url: https://wearedistributed.org/job/performance-test-engineer-iei8d
+2026-12-31 12:01:36,643 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/software-quality-assurance-engineer-remote-entry-level/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/software-quality-assurance-engineer-remote-entry-level/
+2026-12-31 12:01:37,250 INFO [ATS-FAIL] https://wearedistributed.org/job/quality-assurance-engineer-xhn84 403 Client Error: Forbidden for url: https://wearedistributed.org/job/quality-assurance-engineer-xhn84
+2026-12-31 12:01:37,979 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/junior-software-tester-remote-no-experience-necessary/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/junior-software-tester-remote-no-experience-necessary/
+2026-12-31 12:01:38,677 INFO [ATS-FAIL] https://www.monster.com/job-openings/software-tester-remote-charlotte-nc--bd1d058d-9c87-434e-b2c4-6b0cd1d3f739 403 Client Error: HTTP Forbidden for url: https://www.monster.com/job-openings/software-tester-remote-charlotte-nc--bd1d058d-9c87-434e-b2c4-6b0cd1d3f739
+2026-12-31 12:01:39,930 INFO [ATS-FAIL] https://euremotejobs.com/company/Testlio/ 520 Server Error: <none> for url: https://euremotejobs.com/company/Testlio/
+2026-12-31 12:01:41,767 INFO [ATS-FAIL] https://1812.7s.ct.ws/job/entry-level-api-qa-tester-remote-no-degree-required-22ebd67d 403 Client Error: Forbidden for url: https://1812.7s.ct.ws/job/entry-level-api-qa-tester-remote-no-degree-required-22ebd67d
+2026-12-31 12:01:45,106 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/entry-level-software-test-lead-remote/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/entry-level-software-test-lead-remote/
+2026-12-31 12:01:45,802 INFO [ATS-FAIL] https://testerjobusa.wpcomstaging.com/entry-level-qa-test-lead-remote-no-experience-necessary/ 429 Client Error: Too Many Requests for url: https://testerjobusa.wpcomstaging.com/entry-level-qa-test-lead-remote-no-experience-necessary/
+2026-12-31 12:01:46,376 INFO [ATS-FAIL] https://wearedistributed.org/job/qa-lead-10t6u 403 Client Error: Forbidden for url: https://wearedistributed.org/job/qa-lead-10t6u
+2026-12-31 12:01:47,161 INFO [ATS-FAIL] https://1812.7s.ct.ws/job/qa-lead-17 403 Client Error: Forbidden for url: https://1812.7s.ct.ws/job/qa-lead-17
+2026-12-31 12:01:50,379 INFO [ATS-FAIL] https://1812.7s.ct.ws/job/remote-ai-automation-engineer-reputed-company-integrations-6ccaf3b4 403 Client Error: Forbidden for url: https://1812.7s.ct.ws/job/remote-ai-automation-engineer-reputed-company-integrations-6ccaf3b4
+2026-12-31 12:03:39,652 INFO No device provided, using cpu
+2026-12-31 12:03:40,868 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:40,869 WARNING Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+2026-12-31 12:03:40,878 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:40,958 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:40,968 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:40,996 INFO Loading SentenceTransformer model from sentence-transformers/all-MiniLM-L6-v2.
+2026-12-31 12:03:41,043 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:41,053 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config_sentence_transformers.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:41,109 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:41,119 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/README.md "HTTP/1.1 200 OK"
+2026-12-31 12:03:41,234 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:41,241 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/modules.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:41,296 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:41,304 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/sentence_bert_config.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:41,390 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+2026-12-31 12:03:41,446 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:41,457 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:42,072 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/processor_config.json "HTTP/1.1 404 Not Found"
+2026-12-31 12:03:42,137 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-31 12:03:42,192 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-31 12:03:42,250 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/preprocessor_config.json "HTTP/1.1 404 Not Found"
+2026-12-31 12:03:42,300 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:42,310 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:42,393 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:42,402 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:42,463 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:42,474 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/config.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:42,538 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:42,548 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/tokenizer_config.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:42,663 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+2026-12-31 12:03:42,717 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+2026-12-31 12:03:42,938 INFO HTTP Request: HEAD https://huggingface.co/sentence-transformers/all-MiniLM-L6-v2/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+2026-12-31 12:03:42,945 INFO HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/all-MiniLM-L6-v2/1110a243fdf4706b3f48f1d95db1a4f5529b4d41/1_Pooling%2Fconfig.json "HTTP/1.1 200 OK"
+2026-12-31 12:03:43,007 INFO HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/all-MiniLM-L6-v2 "HTTP/1.1 200 OK"
+2026-12-31 12:03:44,460 INFO [FIT-SKIP] id=https://1812.7s.ct.ws/job/qa-lead-17 title='QA Lead | Jobfern' reason=no_description
