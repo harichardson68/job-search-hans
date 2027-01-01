@@ -1,0 +1,112 @@
+{
+  "date": "2027-01-01",
+  "run_id": "20270101_120540",
+  "jobs": [
+    {
+      "job_id": "de165b0634",
+      "number": "1",
+      "number_display": "1",
+      "token": "d0fa20eb21",
+      "run_id": "20270101_120540",
+      "title": "Performance & Security Test Engineer - Secret (Remote)",
+      "company": "Xcelerate Solutions",
+      "track": "Performance Engineering",
+      "score": 382,
+      "url": "http://app.jobvite.com/CompanyJobs/Careers.aspx?c=qEBaVfw4&j=oQLgBfwc&k=Apply&su=fJDbVfwc",
+      "matched_keywords": [
+        "uat",
+        "blazemeter",
+        "gatling",
+        "security+",
+        "career-qa-title",
+        "rag",
+        "test plans",
+        "neoload",
+        "k6",
+        "bottleneck",
+        "ci/cd",
+        "jmeter",
+        "scalability",
+        "jenkins",
+        "loadrunner",
+        "qa+performance",
+        "github actions",
+        "test cases",
+        "microservices",
+        "regression testing"
+      ],
+      "source": "TheirStack",
+      "is_amazon": false,
+      "fit_tier": "Excellent Fit",
+      "fit_analysis": "**Excellent Fit** \u2014 Remote *LoadRunner/performance* expert with *federal clearance* and *security testing* overlap; AI validation aligns with emerging skillset, no major friction.",
+      "level_signal": "none:no-seniority-signal-found",
+      "query": ""
+    },
+    {
+      "job_id": "3b1f88fc97",
+      "number": "2",
+      "number_display": "2",
+      "token": "33187227cf",
+      "run_id": "20270101_120540",
+      "title": "[Remote] AI QA Engineer | Jobfern",
+      "company": "N/A",
+      "track": "AI Engineering",
+      "score": 123,
+      "url": "https://1812.7s.ct.ws/job/remote-ai-qa-engineer-50ec3d00",
+      "matched_keywords": [
+        "ai qa",
+        "ai qa engineer",
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "transferable-title:years-gate-skipped",
+      "query": "\"AI QA engineer\" OR \"AI test engineer\" OR \"AI SDET\" remote"
+    },
+    {
+      "job_id": "86d28a9a5a",
+      "number": "3",
+      "number_display": "3",
+      "token": "ef63b64e0b",
+      "run_id": "20270101_120540",
+      "title": "Performance Engineer | Jobfern",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 50,
+      "url": "https://1812.7s.ct.ws/job/performance-engineer-1",
+      "matched_keywords": [
+        "jmeter",
+        "performance engineer"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "none:no-seniority-signal-found",
+      "query": "\"performance engineer\" \"jmeter\" remote"
+    },
+    {
+      "job_id": "86014b6295",
+      "number": "G1",
+      "number_display": "G1",
+      "token": "073f779348",
+      "run_id": "20270101_120540",
+      "title": "QA Automation Engineer (Remote)",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 35,
+      "url": "https://www.clearancejobs.com/jobs/9359525/qa-automation-engineer-remote?source=job_search",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "is_amazon": false,
+      "fit_tier": "Unknown Fit",
+      "fit_analysis": "**Unknown Fit** \u2014 no job description available; check the posting before applying.",
+      "level_signal": "career-qa-title",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote"
+    }
+  ]
+}
