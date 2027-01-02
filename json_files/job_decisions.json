@@ -20324,5 +20324,101 @@
       "raw_decision": "",
       "timestamp": "2026-12-31 23:00"
     }
+  ],
+  "2027-01-01": [
+    {
+      "job_id": "de165b0634",
+      "number": "1",
+      "title": "Performance & Security Test Engineer - Secret (Remote)",
+      "company": "Xcelerate Solutions",
+      "track": "Performance Engineering",
+      "score": 382,
+      "url": "http://app.jobvite.com/CompanyJobs/Careers.aspx?c=qEBaVfw4&j=oQLgBfwc&k=Apply&su=fJDbVfwc",
+      "matched_keywords": [
+        "uat",
+        "blazemeter",
+        "gatling",
+        "security+",
+        "career-qa-title",
+        "rag",
+        "test plans",
+        "neoload",
+        "k6",
+        "bottleneck",
+        "ci/cd",
+        "jmeter",
+        "scalability",
+        "jenkins",
+        "loadrunner",
+        "qa+performance",
+        "github actions",
+        "test cases",
+        "microservices",
+        "regression testing"
+      ],
+      "source": "TheirStack",
+      "query": "",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2027-01-01 23:00"
+    },
+    {
+      "job_id": "3b1f88fc97",
+      "number": "2",
+      "title": "[Remote] AI QA Engineer | Jobfern",
+      "company": "N/A",
+      "track": "AI Engineering",
+      "score": 123,
+      "url": "https://1812.7s.ct.ws/job/remote-ai-qa-engineer-50ec3d00",
+      "matched_keywords": [
+        "ai qa",
+        "ai qa engineer",
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"AI QA engineer\" OR \"AI test engineer\" OR \"AI SDET\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2027-01-01 23:00"
+    },
+    {
+      "job_id": "86d28a9a5a",
+      "number": "3",
+      "title": "Performance Engineer | Jobfern",
+      "company": "N/A",
+      "track": "Performance Engineering",
+      "score": 50,
+      "url": "https://1812.7s.ct.ws/job/performance-engineer-1",
+      "matched_keywords": [
+        "jmeter",
+        "performance engineer"
+      ],
+      "source": "Google Jobs",
+      "query": "\"performance engineer\" \"jmeter\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2027-01-01 23:00"
+    },
+    {
+      "job_id": "86014b6295",
+      "number": "G1",
+      "title": "QA Automation Engineer (Remote)",
+      "company": "N/A",
+      "track": "QA Automation",
+      "score": 35,
+      "url": "https://www.clearancejobs.com/jobs/9359525/qa-automation-engineer-remote?source=job_search",
+      "matched_keywords": [
+        "career-qa-title"
+      ],
+      "source": "Google Jobs",
+      "query": "\"test automation engineer\" OR \"QA automation engineer\" remote",
+      "decision": "no_response",
+      "reason": null,
+      "raw_decision": "",
+      "timestamp": "2027-01-01 23:00"
+    }
   ]
 }
